@@ -12,7 +12,7 @@ export default function Dashboard() {
     const [url, setURL] = useState("");
 
     const handleDelete = (id) => {
-        setProducts((p) => p.filter((product) => product.id != id));
+        setProducts((p) => p.filter((product) => product.id !== id));
     };
 
     const closeForm = () => {
@@ -37,12 +37,7 @@ export default function Dashboard() {
             url: url,
         };
         setProducts((p) => [...p, product]);
-
-        setName("");
-        setCurrentPrice("");
-        setTargetPrice("");
-        setURL("");
-        setIsFormOpen(false);
+        closeForm();
     };
 
     return (
@@ -68,10 +63,9 @@ export default function Dashboard() {
 
                         <input
                             type="number"
-                            placeholder="Target Price"
+                            placeholder="Target Price (optional)"
                             value={targetPrice}
                             onChange={(n) => setTargetPrice(n.target.value)}
-                            required
                         />
 
                         <input
@@ -89,7 +83,7 @@ export default function Dashboard() {
                             onChange={(n) => setURL(n.target.value)}
                             required
                         />
-                        <button onSubmit={handleDone}>Done</button>
+                        <button type="submit">Done</button>
 
                         <button
                             type="button"

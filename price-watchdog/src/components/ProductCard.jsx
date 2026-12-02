@@ -2,11 +2,18 @@ import "../styling/ProductCard.css";
 
 export default function ProductCard({ product, onDelete }) {
     const { id, name, currentPrice, targetPrice } = product;
+    const isTargetReached =
+        typeof targetPrice === "number" && currentPrice <= targetPrice;
 
     return (
-        <div className="product-card">
+        <div
+            className={`product-card${isTargetReached ? " target-reached" : ""}`}
+        >
             <div className="product-card-header">
                 <p>{name}</p>
+                {isTargetReached && (
+                    <span className="target-badge">Target price reached!</span>
+                )}
                 <p>
                     Target Price:{" "}
                     {typeof targetPrice === "number"
@@ -44,7 +51,8 @@ function LinkButton({ productURL }) {
     return (
         <a 
             href={productURL} 
-            target="_blank" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="click-button"
         >
             Product URL

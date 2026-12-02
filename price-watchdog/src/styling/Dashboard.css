@@ -15,12 +15,12 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(128, 128, 128, 0.5); // 0.5 is for the transparency
+    background-color: rgba(128, 128, 128, 0.5); /* 0.5 is for the transparency */
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 1rem; /* keeps the modal off the screen edges */
-    z-index: 1000; // make sure the content floats above the current display page
+    z-index: 1000; /* make sure the content floats above the current display page */
 }
 
 .modal-content {

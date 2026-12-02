@@ -1,16 +1,30 @@
-# React + Vite
+# Price Watchdog (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app for tracking products you want to buy and the price you're willing to pay for them.
 
-Currently, two official plugins are available:
+## Features
+- Add products with a name, current price, optional target price, and product URL
+- Remove tracked products
+- Cards are highlighted when the current price is at or below your target price
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Products currently come from `src/data/mockData.js` and live in component state, so changes reset on refresh until the backend is in place.
 
-## React Compiler
+## Tech Stack
+- React 19 + Vite
+- React Router
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
+```bash
+npm install
+npm run dev      # start dev server
+npm run build    # production build
+npm run lint     # run ESLint
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+```
+src/
+  components/   # Navbar, Footer, Home, About, Dashboard, ProductList, ProductCard
+  data/         # mock product data
+  styling/      # per-component CSS
+```
