@@ -29,4 +29,15 @@ public class ProductController {
         return productService.create(currentUserService.getCurrentUserId(), req);
     }
 
+    @PutMapping("/{id}")
+    public ProductResponse updateProduct(@PathVariable Long id, @Valid @RequestBody ProductRequest req){
+        return productService.update(currentUserService.getCurrentUserId(), id, req);
+    }
+
+    @DeleteMapping("/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void deleteProduct(@PathVariable Long id){
+        productService.delete(currentUserService.getCurrentUserId(), id);
+    }
+
 }
