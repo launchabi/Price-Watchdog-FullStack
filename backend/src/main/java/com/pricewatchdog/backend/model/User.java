@@ -27,5 +27,6 @@ public class User {
     private String passwordHash;
 
     @CreationTimestamp
+    @Column(nullable = false, updatable = false)
     private Instant createdAt;
 }
