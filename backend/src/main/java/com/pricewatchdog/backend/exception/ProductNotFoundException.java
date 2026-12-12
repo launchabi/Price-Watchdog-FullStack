@@ -2,7 +2,7 @@ package com.pricewatchdog.backend.exception;
 
 public class ProductNotFoundException extends RuntimeException{
 
-    ProductNotFoundException(){
+    public ProductNotFoundException(){
         super("Product Not Found!");
     }
 }
