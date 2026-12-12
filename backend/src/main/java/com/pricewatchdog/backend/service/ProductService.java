@@ -49,5 +49,8 @@ public class ProductService {
         return ProductResponse.from(p);
     }
 
-
+    public void delete(Long userId, Long id){
+        Product p = productRepository.findByIdAndUserId(id, userId).orElseThrow(ProductNotFoundException::new);
+        productRepository.delete(p);
+    }
 }
