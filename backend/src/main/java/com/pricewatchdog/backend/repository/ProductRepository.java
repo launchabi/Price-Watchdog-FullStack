@@ -1,6 +1,7 @@
 package com.pricewatchdog.backend.repository;
 
 import com.pricewatchdog.backend.model.Product;
+import com.pricewatchdog.backend.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
@@ -11,4 +12,5 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
 
     Optional<Product> findByIdAndUserId(Long id, Long userId);
 
+    Long user(User user);
 }

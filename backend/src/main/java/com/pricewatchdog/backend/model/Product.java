@@ -27,7 +27,7 @@ public class Product {
     @Column(nullable = false)
     private String name;
 
-    @Column(nullable = false)
+    @Column(nullable = false, length = 2048)
     private String url;
 
     @Column(precision = 10, scale = 2)
@@ -36,7 +36,7 @@ public class Product {
     @Column(nullable = false, precision = 10, scale = 2)
     private BigDecimal targetPrice;
 
-    @Column(nullable = false)
+    @Column()
     private Instant lastCheckedAt;
 
     @CreationTimestamp
