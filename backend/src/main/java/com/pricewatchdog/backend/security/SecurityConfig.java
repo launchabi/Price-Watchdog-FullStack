@@ -3,6 +3,9 @@ package com.pricewatchdog.backend.security;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
@@ -21,8 +24,10 @@ public class SecurityConfig {
     public SecurityFilterChain securityFilterChain(HttpSecurity http){
         http
                 .authorizeHttpRequests((authorize) -> authorize
-                        .anyRequest().permitAll()
-                ).cors(withDefaults()).csrf(csrf -> csrf.disable());
+                        .requestMatchers("/api/auth/**").permitAll().anyRequest().authenticated()
+                ).sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
+                .oauth2ResourceServer(o -> o.jwt(withDefaults()))
+                .cors(withDefaults()).csrf(csrf -> csrf.disable());
 
         return http.build();
     }
@@ -40,6 +45,12 @@ public class SecurityConfig {
         source.registerCorsConfiguration("/api/**", config);
 
         return source;
-
     }
+
+    @Bean
+    public PasswordEncoder encrypt(){
+        return new BCryptPasswordEncoder();
+    }
+
+
 }
