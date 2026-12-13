@@ -15,7 +15,7 @@ import org.springframework.stereotype.Service;
 
 
 @Service
-@Transactional(readOnly = true)
+@Transactional()
 @RequiredArgsConstructor
 public class AuthService {
 
@@ -37,6 +37,7 @@ public class AuthService {
         userRepository.save(user);
     }
 
+    @Transactional
     public AuthResponse login(LoginRequest req){
         User user = userRepository.findByEmail(req.email())
                 .orElseThrow(InvalidCredentialsException::new);
