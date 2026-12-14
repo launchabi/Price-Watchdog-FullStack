@@ -33,7 +33,6 @@ public class ProductService {
         p.setName(req.name());
         p.setUrl(req.url());
         p.setTargetPrice(req.targetPrice());
-        p.setCurrentPrice(req.currentPrice());
 
         return ProductResponse.from(productRepository.save(p));
     }
@@ -44,7 +43,6 @@ public class ProductService {
         p.setName(req.name());
         p.setUrl(req.url());
         p.setTargetPrice(req.targetPrice());
-        p.setCurrentPrice(req.currentPrice());
 
         return ProductResponse.from(p);
     }

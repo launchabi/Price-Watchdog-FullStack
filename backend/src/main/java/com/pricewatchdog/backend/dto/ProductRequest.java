@@ -11,8 +11,7 @@ import java.math.BigDecimal;
 public record ProductRequest (
         @NotBlank String name,
         @NotBlank @URL String url,
-        @NotNull @Positive @Digits(integer = 8, fraction = 2) BigDecimal targetPrice,
-        @Positive BigDecimal currentPrice
+        @NotNull @Positive @Digits(integer = 8, fraction = 2) BigDecimal targetPrice
 ){
 
 }
