@@ -33,7 +33,6 @@ public class ProductService {
         p.setName(req.name());
         p.setUrl(req.url());
         p.setTargetPrice(req.targetPrice());
-        p.setCurrentPrice(req.currentPrice());
 
         return ProductResponse.from(productRepository.save(p));
     }
@@ -42,9 +41,15 @@ public class ProductService {
         Product p = productRepository.findByIdAndUserId(id, userId).orElseThrow(ProductNotFoundException::new);
 
         p.setName(req.name());
+
+
+        if(!p.getUrl().equals(req.url())){
+            p.setCurrentPrice(null);
+            p.setLastCheckedAt(null);
+        }
+
         p.setUrl(req.url());
         p.setTargetPrice(req.targetPrice());
-        p.setCurrentPrice(req.currentPrice());
 
         return ProductResponse.from(p);
     }
