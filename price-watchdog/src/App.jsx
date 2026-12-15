@@ -4,7 +4,10 @@ import Dashboard from "./components/Dashboard";
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import About from "./components/About";
-import Footer from "./components/Footer"
+import Footer from "./components/Footer";
+import Login from "./components/Login";
+import Register from "./components/Register";
+import ProtectedRoute from "./auth/ProtectedRoute";
 
 function App() {
     return (
@@ -12,8 +15,17 @@ function App() {
             <Navbar />
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/dashboard" element={<Dashboard />} />
                 <Route path="/about" element={<About />} />
+                <Route path="/login" element={<Login />} />
+                <Route path="/register" element={<Register />} />
+                <Route
+                    path="/dashboard"
+                    element={
+                        <ProtectedRoute>
+                            <Dashboard />
+                        </ProtectedRoute>
+                    }
+                />
             </Routes>
             <Footer />
         </>

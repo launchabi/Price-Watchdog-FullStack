@@ -1,6 +1,10 @@
+import { Link } from "react-router-dom";
+import { useAuth } from "../auth/AuthContext";
 import "../styling/Home.css";
 
 export default function Home() {
+    const { isLoggedIn } = useAuth();
+
     return (
         <div className="home">
             <h2>We watch. You wait. You win</h2>
@@ -12,42 +16,43 @@ export default function Home() {
                 </p>
 
                 <p>
-                    Just click the dashboard, add a product and fill out the
-                    required details and we will do all of the heavy lifting for
-                    you!
+                    {isLoggedIn ? (
+                        <>Head to your <Link to="/dashboard">dashboard</Link></>
+                    ) : (
+                        <>
+                            <Link to="/register">Create an account</Link> or{" "}
+                            <Link to="/login">log in</Link>
+                        </>
+                    )}
+                    , add a product with the price you want to pay, and we will
+                    do the heavy lifting.
                 </p>
             </section>
 
             <section className="features-list">
                 <div>
                     <p className="features-list-item">
-                        {" "}
-                        Check automatically every day -- set it once, forget
-                        about it.
+                        Prices are checked automatically every 4 hours -- set it once, forget about it.
                     </p>
                 </div>
 
                 <div>
                     <p className="features-list-item">
-                        {" "}
-                        Add any kind of product from any e-commerce website and
-                        monitor without thinking about it
+                        Track products from Amazon, Target, Walmart and eBay.
                     </p>
                 </div>
 
                 <div>
                     <p className="features-list-item">
-                        {" "}
-                        Get an email the moment a price drops to what you're
-                        willing to pay.
+                        Your dashboard highlights every product that has dropped to your target price.
                     </p>
                 </div>
             </section>
 
             <section>
                 <p className="bottom-footer">
-                    Built as a project to find real deals not big corporations
-                    that are telling you that it is a good deal
+                    Built as a project to find real deals, not the ones big
+                    corporations tell you are a good deal.
                 </p>
             </section>
         </div>
