@@ -38,6 +38,7 @@ public class ProductService {
         p.setName(req.name());
         p.setUrl(req.url());
         p.setTargetPrice(req.targetPrice());
+        p.setCurrentPrice(req.currentPrice()); // optional, null if the user left it blank
 
         return ProductResponse.from(productRepository.save(p));
     }
@@ -56,6 +57,7 @@ public class ProductService {
 
         p.setUrl(req.url());
         p.setTargetPrice(req.targetPrice());
+        // req.currentPrice() is ignored here: after creation only the scheduler updates the price
 
         return ProductResponse.from(p);
     }

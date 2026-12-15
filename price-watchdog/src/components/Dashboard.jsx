@@ -3,7 +3,7 @@ import ProductList from "./ProductList";
 import { createProduct, deleteProduct, listProducts, updateProduct } from "../api/products";
 import "../styling/Dashboard.css";
 
-const EMPTY_FORM = { name: "", targetPrice: "", url: "" };
+const EMPTY_FORM = { name: "", targetPrice: "", currentPrice: "", url: "" };
 
 export default function Dashboard() {
     const [products, setProducts] = useState([]);
@@ -50,6 +50,7 @@ export default function Dashboard() {
         setForm({
             name: product.name,
             targetPrice: String(product.targetPrice),
+            currentPrice: "", // not editable: only the scheduler updates it after creation
             url: product.url,
         });
         setIsFormOpen(true);
@@ -74,6 +75,8 @@ export default function Dashboard() {
             name: form.name.trim(),
             url: form.url.trim(),
             targetPrice: Number(form.targetPrice),
+            // Optional: blank -> null, so the card shows "-" until the first check
+            currentPrice: form.currentPrice === "" ? null : Number(form.currentPrice),
         };
 
         try {
@@ -147,6 +150,23 @@ export default function Dashboard() {
                         />
                         {fieldErrors.targetPrice && (
                             <p className="field-error">{fieldErrors.targetPrice}</p>
+                        )}
+
+                        {/* Only when adding: after that, the scheduler keeps the price up to date */}
+                        {editingId === null && (
+                            <>
+                                <input
+                                    type="number"
+                                    placeholder="Current Price (optional)"
+                                    value={form.currentPrice}
+                                    onChange={updateField("currentPrice")}
+                                    step="0.01"
+                                    min="0.01"
+                                />
+                                {fieldErrors.currentPrice && (
+                                    <p className="field-error">{fieldErrors.currentPrice}</p>
+                                )}
+                            </>
                         )}
 
                         <input
