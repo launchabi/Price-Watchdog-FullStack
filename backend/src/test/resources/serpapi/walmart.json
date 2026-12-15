@@ -1,0 +1,446 @@
+{
+  "search_metadata": {
+    "id": "6b208b770c3a08718db51519",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/xGhvH-8RiMaR0FpL21jGbWPuITuUZ5ffbv9G-tSTDdw/6b208b770c3a08718db51519.json",
+    "markdown_endpoint": "https://serpapi.com/searches/xGhvH-8RiMaR0FpL21jGbWPuITuUZ5ffbv9G-tSTDdw/6b208b770c3a08718db51519.md",
+    "created_at": "2026-12-15 00:36:07 UTC",
+    "processed_at": "2026-12-15 00:36:07 UTC",
+    "walmart_product_url": "https://www.walmart.com/ip/19906152691",
+    "raw_html_file": "https://serpapi.com/searches/xGhvH-8RiMaR0FpL21jGbWPuITuUZ5ffbv9G-tSTDdw/6b208b770c3a08718db51519.html",
+    "prettify_html_file": "https://serpapi.com/searches/xGhvH-8RiMaR0FpL21jGbWPuITuUZ5ffbv9G-tSTDdw/6b208b770c3a08718db51519.prettify",
+    "total_time_taken": 7.81
+  },
+  "search_parameters": {
+    "product_id": "19906152691",
+    "engine": "walmart_product",
+    "device": "desktop"
+  },
+  "search_information": {
+    "location": {
+      "postal_code": "95829",
+      "province_code": "CA",
+      "city": "Sacramento",
+      "store_id": "3081"
+    }
+  },
+  "product_result": {
+    "us_item_id": "19906152691",
+    "product_id": "6KTE6OS89DJ9",
+    "upc": "840044715450",
+    "title": "eos Toasted Marshmallow Body Lotion, 24 Hour Moisturizing Daily Body Moisturizer for Dry Skin with Shea Butter & Vitamin E, 16 oz",
+    "short_description_html": "Bring the ultimate cozy warmth to your daily skin care routine with eos Toasted Marshmallow Body Lotion, a highly moisturizing scented lotion that delivers a full 24 hours of rich dry skin defense to deeply nourish and soften skin. Formulated with our signature complex of 7 natural oils and butters, including wild-harvested shea butter, conditioning shea oil, and antioxidant Vitamin E, this daily body moisturizer seals in long-lasting hydration and cushions your skin against harsh environmental dryness.\n\nThe comforting, fast-absorbing texture wraps your body in velvety moisture, melting in quickly with an entirely non-greasy and non-sticky finish that leaves a nostalgic fragrance trail of warm caramelized sugar, marshmallow fluff, and campfire vanilla. Dermatologist-tested, hypoallergenic, and cruelty-free, this clean body moisturizer is made completely free of parabens, phthalates, and gluten.",
+    "detailed_description_html": "<ul>  <li>eos Toasted Marshmallow Body Lotion is a highly moisturizing scented lotion that delivers rich dry skin defense to deeply nourish and soften skin.</li>  <li>Delivers up to 24 hours of deep moisture to help hydrate dry skin and leave the entire body feeling silky, smooth, and radiant.</li>  <li>Made with wild-harvested shea butter and shea oil to help intensely condition skin and support a healthy moisture barrier.</li>  <li>Formulated with protective Vitamin E and a blend of 7 nourishing oils and butters that help lock in moisture all day.</li>  <li>The comforting, fast-absorbing texture wraps the body in velvety moisture, melting in quickly with an entirely non-greasy and non-sticky finish.</li>  <li>The lightweight, non-greasy formula glides on smoothly and absorbs instantly into the skin without a heavy or sticky after-feel.</li>  <li>Great for everyday body care, morning or nighttime use, dry climates, or any areas that need an extra touch of smooth hydration.</li>  <li>Dermatologist-recommended, and completely free of parabens, phthalates, drying alcohols, and gluten.</li> </ul>",
+    "categories": [
+      {
+        "name": "Personal Care",
+        "url": "https://www.walmart.com/cp/personal-care/1005862"
+      },
+      {
+        "name": "eos",
+        "url": "https://www.walmart.com/cp/eos/7994825"
+      },
+      {
+        "name": "eos Lotion",
+        "url": "https://www.walmart.com/cp/eos-lotion/6287897"
+      }
+    ],
+    "seller_id": "F55CDC31AB754BB68FE0B39041159D63",
+    "catalog_seller_id": 0,
+    "seller_name": "Walmart.com",
+    "serpapi_seller_link": "https://serpapi.com/search.json?catalog_seller_id=0&engine=walmart_seller",
+    "specification_highlights": [
+      {
+        "key": "Skin care concern",
+        "value": "Dryness",
+        "display_name": "Skin care concern"
+      },
+      {
+        "key": "Skin type",
+        "value": "All, Dry",
+        "display_name": "Skin type"
+      },
+      {
+        "key": "Skin care key benefits",
+        "value": "Moisturizing",
+        "display_name": "Skin care key benefits"
+      },
+      {
+        "key": "Scent",
+        "value": "Toasted Marshmallow",
+        "display_name": "Scent"
+      },
+      {
+        "key": "Form",
+        "value": "Lotion",
+        "display_name": "Form"
+      },
+      {
+        "key": "Brand",
+        "value": "eos",
+        "display_name": "Brand"
+      },
+      {
+        "key": "Size",
+        "value": "16 fl oz",
+        "display_name": "Size"
+      },
+      {
+        "key": "Body part",
+        "value": "Body",
+        "display_name": "Body part"
+      },
+      {
+        "key": "Scent family",
+        "value": "Fresh",
+        "display_name": "Scent family"
+      },
+      {
+        "key": "Age group",
+        "value": "Teen",
+        "display_name": "Age group"
+      },
+      {
+        "key": "Primary ingredient",
+        "value": "Shea Oil",
+        "display_name": "Primary ingredient"
+      },
+      {
+        "key": "Product line",
+        "value": "Shea Better Body Lotion",
+        "display_name": "Product line"
+      },
+      {
+        "key": "Gender",
+        "value": "Female",
+        "display_name": "Gender"
+      },
+      {
+        "key": "Product net content parent",
+        "value": "16 Fluid Ounces",
+        "display_name": "Product net content parent"
+      }
+    ],
+    "indications": [
+      {
+        "name": "Skin Care Concern",
+        "value": "Dryness"
+      }
+    ],
+    "directions": [
+      {
+        "name": "Instructions",
+        "value": "Pump eos Toasted Marshmallow Body Lotion onto clean, dry skin and massage over the entire body until absorbed. Apply daily as a comforting body moisturizer, especially before heading outdoors into cold weather or right before bed. layer with rich vanilla scents to construct an ultra-warm winter body care routine."
+      }
+    ],
+    "ingredients": "Water/Eau, Glycerin, Isopropyl Palmitate, Cetyl Ethylhexanoate, Glyceryl Stearate SE,\nCetyl Alcohol, Fragrance/Parfum, Dimethicone, Butyrospermum Parkii (Shea) Butter,\nButyrospermum Parkii (Shea) Oil, Petrolatum, Mineral Oil (Huile Minérale), Carbomer,\nCaprylyl Glycol, Hexylene Glycol, Phenoxyethanol, Palmitic Acid, Stearic Acid, Myristic\nAcid, Disodium EDTA, Sodium Hydroxide, Tocopheryl Acetate, Citric Acid, Vanillin.",
+    "product_type_id": "1059",
+    "product_type": "Body Moisturizers",
+    "manufacturer": "eos",
+    "product_page_url": "https://www.walmart.com/ip/eos-Toasted-Marshmallow-Body-Lotion-24-Hour-Moisturizing-Daily-Body-Moisturizer-for-Dry-Skin-with-Shea-Butter-Vitamin-E-16-oz/19906152691",
+    "price_map": {
+      "unit_price": 0.624,
+      "price": 9.98,
+      "currency": "USD"
+    },
+    "min_quantity": 1,
+    "max_quantity": 12,
+    "in_stock": true,
+    "images": [
+      "https://i5.walmartimages.com/seo/eos-Toasted-Marshmallow-Body-Lotion-24-Hour-Moisturizing-Daily-Body-Moisturizer-for-Dry-Skin-with-Shea-Butter-Vitamin-E-16-oz_80cdbe0c-5858-438e-b115-d723a13ad1fc.f2d860712b45d93a775d8ff5b02220fe.jpeg",
+      "https://i5.walmartimages.com/asr/e540d85d-cfae-46d4-ba68-136e40fab568.f303e3201d38da635a1ee6c5e0c6bb7d.jpeg",
+      "https://i5.walmartimages.com/asr/6317a748-5f45-4db7-9cb2-6b4d964ff5c5.91425b1cff36e9fe9e295e58f99b70f8.jpeg",
+      "https://i5.walmartimages.com/asr/05836e61-0234-44c9-8af1-551fa6b1375b.a5fbf77f6d6656457c2e581a34a8e3c1.jpeg",
+      "https://i5.walmartimages.com/asr/6b5662bc-8fe0-410d-95fa-e0ceed2d472f.4d299f505b4ac96f57af3e1e06e16510.jpeg",
+      "https://i5.walmartimages.com/asr/5d7a2a9a-608e-49e1-861a-f555e12b558d.ab2ddeabb9c114095b903469af3b2c60.jpeg",
+      "https://i5.walmartimages.com/asr/41627b8e-c474-434d-bc06-91d6b71c33a8.13c6cc634996d12ff30c22b7feb5a94c.jpeg",
+      "https://i5.walmartimages.com/asr/9c120942-9b34-434c-834d-17b49f29b201.d98437461b1818f50ed0fc0c0d3fa2a6.jpeg",
+      "https://i5.walmartimages.com/asr/5d598dac-5556-4baa-b9d0-9b0d0091dbe0.5b77688c08813d86120b2073fa8c0cdf.jpeg"
+    ],
+    "reviews": 2226,
+    "rating": 4.5,
+    "offer_id": "BC91E056D4DA3C52B84D50675A97E7E8",
+    "offer_type": "ONLINE_AND_STORE",
+    "offers": [
+      {
+        "seller_id": "F55CDC31AB754BB68FE0B39041159D63",
+        "catalog_seller_id": 0,
+        "seller_display_name": "Walmart.com",
+        "serpapi_seller_link": "https://serpapi.com/search.json?catalog_seller_id=0&engine=walmart_seller",
+        "price": 9.98
+      }
+    ],
+    "shipping_option": {
+      "available": true,
+      "location": "Sacramento, 95829",
+      "arrival_date": "2026-12-15T22:59:00.000Z"
+    },
+    "pickup_option": {
+      "available": true,
+      "location": "Sacramento Supercenter",
+      "pickup_time": "2026-12-14T20:00:00.000-08:00",
+      "timezone": "US/Pacific",
+      "aisle": "G19"
+    },
+    "delivery_option": {
+      "available": true,
+      "price": "7.95",
+      "location": "Sacramento, 95829",
+      "express_minutes": 44,
+      "delivery_time": "2026-12-14T20:00:00.000-08:00",
+      "timezone": "US/Pacific"
+    },
+    "badges": [
+      {
+        "id": "L1102",
+        "key": "SOCIAL_PROOF_PURCHASES_FLAG",
+        "name": "1K+ bought since yesterday, try a subscription"
+      },
+      {
+        "id": "L1200",
+        "key": "CUSTOMER_PICK",
+        "name": "Overall pick",
+        "query": "eos toasted marshmallow"
+      }
+    ],
+    "early_access_event": false,
+    "walmart_plus_member": false,
+    "seller_options": {
+      "number_of_additional_sellers": 2,
+      "serpapi_product_sellers_link": "https://serpapi.com/search.json?engine=walmart_product_sellers&product_id=19906152691"
+    }
+  },
+  "reviews_results": {
+    "ratings": [
+      {
+        "stars": 1,
+        "count": 134
+      },
+      {
+        "stars": 2,
+        "count": 54
+      },
+      {
+        "stars": 3,
+        "count": 100
+      },
+      {
+        "stars": 4,
+        "count": 164
+      },
+      {
+        "stars": 5,
+        "count": 1774
+      }
+    ],
+    "reviews": {
+      "recommended_percentage": 75,
+      "rating": 4.5,
+      "count": 2226,
+      "top_positive": {
+        "title": "Smells Like A Sweet Treat",
+        "text": "I just picked up the Eos Toasted Marshmallow lotion and the scent is amazing. It has a sweet caramel marshmallow scent without being overpowering. The lotion goes on smoothly, absorbs quickly, and leaves my skin feeling soft and moisturized. Definitely a great everyday lotion, especially if you love sweet scents.",
+        "rating": 5,
+        "positive_feedback": 12,
+        "negative_feedback": 3,
+        "review_submission_time": "6/10/2026",
+        "user_nickname": "Tiffany",
+        "customer_type": [
+          "VerifiedPurchaser"
+        ]
+      },
+      "top_negative": {
+        "title": "Burnt plastic marshmallow",
+        "text": "Do not waste your money! It smells like chemicals. Like a marshmallow on a melted plastic fork. God, I hate it how much people lie when they promote products. ZERO stars!!",
+        "rating": 1,
+        "positive_feedback": 5,
+        "negative_feedback": 2,
+        "review_submission_time": "6/15/2026",
+        "user_nickname": "Patricia",
+        "customer_type": [
+          "VerifiedPurchaser"
+        ]
+      },
+      "top_mentions": [
+        {
+          "name": "Scent",
+          "count": 180
+        },
+        {
+          "name": "Value For Money",
+          "count": 10
+        },
+        {
+          "name": "Skin Feel",
+          "count": 9
+        },
+        {
+          "name": "Hydration",
+          "count": 8
+        },
+        {
+          "name": "For Fall",
+          "count": 7
+        },
+        {
+          "name": "Quick Absorption",
+          "count": 6
+        },
+        {
+          "name": "Caramel Scent",
+          "count": 7
+        },
+        {
+          "name": "Skin Smoothness",
+          "count": 6
+        },
+        {
+          "name": "Formulation",
+          "count": 6
+        },
+        {
+          "name": "Ease Of Layering",
+          "count": 5
+        },
+        {
+          "name": "Texture",
+          "count": 2
+        },
+        {
+          "name": "Summer Use",
+          "count": 3
+        },
+        {
+          "name": "Softness",
+          "count": 4
+        },
+        {
+          "name": "Quality",
+          "count": 4
+        },
+        {
+          "name": "Dry Skin Relief",
+          "count": 4
+        },
+        {
+          "name": "Lightweight Feel",
+          "count": 3
+        },
+        {
+          "name": "Fine Mist",
+          "count": 3
+        },
+        {
+          "name": "After-shower Use",
+          "count": 3
+        },
+        {
+          "name": "Vanilla Scent",
+          "count": 3
+        },
+        {
+          "name": "Morning Use",
+          "count": 3
+        }
+      ],
+      "customer_reviews": [
+        {
+          "title": "The fragrance is addictive!",
+          "text": "I never thought I would wish a body lotion were flavored...but, if you were to smell it you'd understand!\n\nI have been using a different scent gor the past few months and I wanted to buy a new one prior to hitting bottom on it.  I am so glad I did.  I put it on in the morning and late in the afternoon I received to compliments from strangers while I was in town for a quick errand.  I had assumed the scent dissipated.  Nope!!\n\nI highly recommend trying this!!",
+          "rating": 5,
+          "review_submission_time": "10/18/2026",
+          "user_nickname": "judi",
+          "customer_type": [
+            "VerifiedPurchaser",
+            "top1000Contributor"
+          ]
+        },
+        {
+          "title": "Great moisturizer for teen stocking stuffers",
+          "text": "Great stocking stuffers for teens. My Granddaughters love this lotion. I keep them stocked when they run out. i have bought a few different scents and they smell very good and the lotion feels great. My grands swim a lot and our city water is harsh. Kids or adults would like this lotion but I think it is pretty popular with the teens. I will also get more for Christmas for them.",
+          "rating": 5,
+          "review_submission_time": "11/29/2026",
+          "user_nickname": "GM",
+          "customer_type": [
+            "VerifiedPurchaser"
+          ]
+        },
+        {
+          "title": "THE BEST EOS !! WORTH THE BUY!",
+          "text": "This is one of my favorite EOS body lotion scents if I could get this in an oil,shower gel,perfume ,shampoo and every other product known to man I would . During the holiday time I purchased this with an another couple of products to scent layer( pair with the pistachio lotion and you'll smell like a sweet creamy pistachio, pair with the jergensvanilla  chai lotion and you'll smell like a sweet baked pie )  however I enjoy this on its own just as much ! It truly does smell like a toasted marshmallow ! You will not regret this purchase .",
+          "rating": 5,
+          "review_submission_time": "11/26/2026",
+          "user_nickname": "kat",
+          "customer_type": [
+            "VerifiedPurchaser",
+            "Staff"
+          ]
+        },
+        {
+          "title": "eos Toasted Marshmallow Body Lotion",
+          "text": "This scent is perfect for the fall and winter time in my opinion. I am obsessed with this scent and the lasting power is 10/10",
+          "rating": 5,
+          "review_submission_time": "10/8/2026",
+          "user_nickname": "Sam",
+          "customer_type": [
+            "VerifiedPurchaser"
+          ]
+        },
+        {
+          "title": "EOS",
+          "text": "this one, hands-down is my favorite",
+          "rating": 5,
+          "review_submission_time": "11/5/2026",
+          "user_nickname": "Michael",
+          "customer_type": [
+            "VerifiedPurchaser",
+            "Staff"
+          ]
+        },
+        {
+          "title": "Smells Like A Sweet Treat",
+          "text": "I just picked up the Eos Toasted Marshmallow lotion and the scent is amazing. It has a sweet caramel marshmallow scent without being overpowering. The lotion goes on smoothly, absorbs quickly, and leaves my skin feeling soft and moisturized. Definitely a great everyday lotion, especially if you love sweet scents.",
+          "rating": 5,
+          "review_submission_time": "6/10/2026",
+          "user_nickname": "Tiffany",
+          "customer_type": [
+            "VerifiedPurchaser"
+          ]
+        },
+        {
+          "title": "Absorbent scented lotion",
+          "text": "[This review was collected as part of a promotion.] Smells like marshmallow but it's not overpowering. It's a very light but sweet scent. It's not greasy but is creamy and absorbs well! Some scented lotions don't seem to hydrate well but this kept my skin hydrated for several hours after using.",
+          "rating": 4,
+          "review_submission_time": "9/25/2026",
+          "user_nickname": "KristenB"
+        },
+        {
+          "text": "It absorbs super fast and feels great on the skin.  Only downside is the scent is very strong.",
+          "rating": 4,
+          "review_submission_time": "9/12/2026",
+          "user_nickname": "scribe390",
+          "customer_type": [
+            "VerifiedPurchaser"
+          ]
+        },
+        {
+          "title": "Are my hands really dry again?? They sure feel dry",
+          "text": "First off I am crazy  for anything Toasted Marshmallow or even marshmallow and coconut as well. I am very pleased with the scent. It's great. The cream feels wonderful. It's slightly greasy at the beginning but it feels so good and also disappears soon after application. What I'm concerned with is if it's actually a good moisturizer. It seems like my hands feel dry and thirsty right away again. I end up having to use so much of it throughout the day. My hands never feel moisturized enough. \nHere's the only caveat I can say towards that…maybe it's because I live in the desert and it is summertime. I'd really love to hear if this has been anyone else's experience.",
+          "rating": 3,
+          "review_submission_time": "8/26/2026",
+          "user_nickname": "Jackie",
+          "customer_type": [
+            "VerifiedPurchaser"
+          ]
+        },
+        {
+          "title": "Smells horrible!",
+          "text": "Wow this is the worst thing I've ever smelt. I smelt it in stores and it was fine but when I got home and put it on my skin it was so disgusting. It smells artificial af like chemicals. I literally had to shower to get the smell offf me. I could still smell it on me the next morning and my fav vanilla cashmere doesn't even last that long. Do not buy",
+          "rating": 1,
+          "review_submission_time": "11/11/2026",
+          "user_nickname": "queenie123"
+        }
+      ]
+    }
+  }
+}

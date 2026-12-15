@@ -46,4 +46,10 @@ public class GlobalExceptionHandler {
     public ProblemDetail handleInvalidCredentials(InvalidCredentialsException ex){
         return ProblemDetail.forStatusAndDetail(HttpStatus.UNAUTHORIZED, ex.getMessage());
     }
+
+    public ProblemDetail handleUnsupportedStore(UnsupportedStoreException ex){
+        ProblemDetail pd = ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, "Validation Failed");
+        pd.setProperty("errors", Map.of("url", ex.getMessage()));
+        return pd;
+    }
 }

@@ -1,5 +1,6 @@
 package com.pricewatchdog.backend.pricecheck;
 
+import com.pricewatchdog.backend.exception.HttpStatusException;
 import com.pricewatchdog.backend.exception.UnsafeUrlException;
 import org.springframework.stereotype.Component;
 
@@ -61,7 +62,7 @@ public class SafeHttpFetcher {
                 }
 
                 if (status != 200) {
-                    throw new IllegalStateException("Unexpected HTTP status " + status + " from " + current.getHost());
+                    throw new HttpStatusException(status, current.getHost());
                 }
 
                 byte[] bytes = body.readNBytes(MAX_BYTES);

@@ -1,0 +1,1276 @@
+{
+  "search_metadata": {
+    "id": "6b20893647526678cf14e64e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JvlLfWwx_Nho3Erh7sAH3sShl2gn9CKYrQWXaISeFb4/6b20893647526678cf14e64e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/JvlLfWwx_Nho3Erh7sAH3sShl2gn9CKYrQWXaISeFb4/6b20893647526678cf14e64e.md",
+    "created_at": "2026-12-15 00:26:30 UTC",
+    "processed_at": "2026-12-15 00:26:30 UTC",
+    "amazon_product_url": "https://www.amazon.com/dp/B09XS7JWHH/?",
+    "raw_html_file": "https://serpapi.com/searches/JvlLfWwx_Nho3Erh7sAH3sShl2gn9CKYrQWXaISeFb4/6b20893647526678cf14e64e.html",
+    "total_time_taken": 7.69
+  },
+  "search_parameters": {
+    "engine": "amazon_product",
+    "asin": "B09XS7JWHH",
+    "amazon_domain": "amazon.com",
+    "device": "desktop"
+  },
+  "product_results": {
+    "categories": [
+      {
+        "position": 1,
+        "name": "Electronics",
+        "link": "https://www.amazon.com/electronics-store/b/ref=dp_bc_1?ie=UTF8&node=172282",
+        "node": "172282",
+        "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&device=desktop&engine=amazon&node=172282"
+      },
+      {
+        "position": 2,
+        "name": "Headphones, Earbuds & Accessories",
+        "link": "https://www.amazon.com/Headphones-Earbuds-Accessories/b/ref=dp_bc_2?ie=UTF8&node=24046923011",
+        "node": "24046923011",
+        "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&device=desktop&engine=amazon&node=24046923011"
+      },
+      {
+        "position": 3,
+        "name": "Headphones & Earbuds",
+        "link": "https://www.amazon.com/Headphones-Accessories-Supplies/b/ref=dp_bc_3?ie=UTF8&node=172541",
+        "node": "172541",
+        "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&device=desktop&engine=amazon&node=172541"
+      },
+      {
+        "position": 4,
+        "name": "Over-Ear Headphones",
+        "link": "https://www.amazon.com/Over-Ear-Headphones/b/ref=dp_bc_4?ie=UTF8&node=12097479011",
+        "node": "12097479011",
+        "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&device=desktop&engine=amazon&node=12097479011"
+      }
+    ],
+    "asin": "B09XS7JWHH",
+    "title": "Sony WH-1000XM5 Premium Noise Cancelling Wireless Headphones, Black",
+    "link": "https://www.amazon.com/dp/B07YJFWNBR?ref_=gc_detail_dexarafcmas",
+    "link_clean": "https://www.amazon.com/dp/B09XS7JWHH/",
+    "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B09XS7JWHH&device=desktop&engine=amazon_product",
+    "description": "Dive into an immersive audio experience with the Sony WH-1000XM5, a pair of top-tier noise cancelling headphones. Equipped with dual processors controlling 8 microphones, these noise cancelling headphones bluetooth offer unparalleled noise cancellation and superior call quality. Discover the brilliance of sound quality, meticulously crafted with the new Integrated Processor V1, in these over-ear headphones. Whether you're a casual listener or an audiophile, the Sony WH-1000XM5's superior sound quality in these over ear headphones will take your audio experience to a whole new level. Experience the clarity of hands-free calling with this wireless headset, equipped with 4 beamforming microphones, precise voice pickup, and advanced audio signal processing. A game-changer for those who frequently take calls on the go, these head phones guarantee clear and uninterrupted conversations. Revel in the long-lasting battery life of the Sony WH-1000XM5, offering up to 30 hours of playback with quick charging capabilities. This means you can enjoy 3 hours of playback with just a 3-minute charge, perfect for long commutes, flights, or when you're on the move and don't have time for a full charge. Enjoy the ultimate comfort with the Sony WH-1000XM5's ultra-comfortable, lightweight design featuring soft fit leather. These headphones ensure extended wear without discomfort, whether you're working, traveling, or just relaxing, they provide the ultimate comfort for all-day wear.",
+    "variants": [
+      {
+        "title": "Color",
+        "items": [
+          {
+            "position": 1,
+            "asin": "B09XS7JWHH",
+            "name": "Black",
+            "image": "https://m.media-amazon.com/images/I/31vOBg8cPaL._SS64_.jpg",
+            "selected": true,
+            "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B09XS7JWHH&device=desktop&engine=amazon_product"
+          },
+          {
+            "position": 2,
+            "asin": "B09XSDMT4F",
+            "name": "Silver",
+            "image": "https://m.media-amazon.com/images/I/21F6MKKV6EL._SS64_.jpg",
+            "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B09XSDMT4F&device=desktop&engine=amazon_product"
+          },
+          {
+            "position": 3,
+            "asin": "B0DDV3FRHR",
+            "name": "Smoky Pink",
+            "image": "https://m.media-amazon.com/images/I/21T2z62xo+L._SS64_.jpg",
+            "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0DDV3FRHR&device=desktop&engine=amazon_product"
+          },
+          {
+            "position": 4,
+            "asin": "B0BXYCS74H",
+            "name": "Midnight Blue",
+            "image": "https://m.media-amazon.com/images/I/31KJczEWKOL._SS64_.jpg",
+            "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0BXYCS74H&device=desktop&engine=amazon_product"
+          }
+        ]
+      }
+    ],
+    "thumbnail": "https://m.media-amazon.com/images/I/61O3iMlnJIL._AC_SX300_SY300_QL70_FMwebp_.jpg",
+    "thumbnails": [
+      "https://m.media-amazon.com/images/I/61O3iMlnJIL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51A17cIdhKL._AC_SL1080_.jpg",
+      "https://m.media-amazon.com/images/I/81+4fB1ehJL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61VUD9Zh9sL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/81kCCjRFZTL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81q1SrpG1PL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81zk7HFkz7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51pFYV7FHdL._AC_SL1200_.jpg",
+      "https://m.media-amazon.com/images/I/61Gdpfwb4VL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71GMFf-4cwL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51QK24rMqIL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81qBGts7k7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71NHOYt5-xL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71wfM0kcGiL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61hSY1MJ2OL._AC_SL1500_.jpg"
+    ],
+    "rating": 4.2,
+    "reviews": 20527,
+    "bought_last_month": "1K+ bought in past month",
+    "price": "$199.99",
+    "extracted_price": 199.99,
+    "delivery": [
+      "FREE delivery December 26 - 31",
+      "Or fastest delivery December 26 - 29",
+      "Arrives after Christmas. Need a gift sooner? Send an Amazon Gift Card today by email or text message."
+    ]
+  },
+  "purchase_options": {
+    "single_offer": {
+      "caption": "Used: Very Good",
+      "price": "$199.99",
+      "extracted_price": 199.99,
+      "delivery": [
+        "FREE delivery December 26 - 31",
+        "Or fastest delivery December 26 - 29",
+        "Arrives after Christmas. Need a gift sooner? Send an Amazon Gift Card today by email or text message."
+      ]
+    }
+  },
+  "item_specifications": {
+    "brand": "Sony",
+    "color": "Black",
+    "ear_placement": "Over Ear",
+    "form_factor": "Over Ear",
+    "impedance": "48 ohm"
+  },
+  "about_item": [
+    "PREMIUM NOISE CANCELLATION: Two processors control 8 microphones for unprecedented noise cancellation. With Auto NC Optimizer, noise canceling is automatically optimized based on your wearing conditions and environment.",
+    "MAGNIFICENT SOUND: Engineered to perfection with the new Integrated Processor V1.",
+    "CRYSTAL CLEAR HANDS-FREE CALLING: 4 beamforming microphones, precise voice pickup, and advanced audio signal processing.",
+    "LONG BATTERY LIFE: Up to 30-hour battery life with quick charging (3 min charge for 3 hours of playback).",
+    "ULTRA-COMFORTABLE: Lightweight design with soft fit leather.",
+    "MULTIPOINT CONNECTION: Quickly switch between devices.",
+    "CARRY CASE INCLUDED: Carry your headphones effortlessly in the redesigned case.",
+    "INTUTIVE TOUCH CONTROLS: Pause play skip tracks, control volume, activate your voice assistant, and answer phone calls.",
+    "SPEAK-TO-CHAT: Automatically pauses music when you speak, letting sound in so you can conduct your conversation.",
+    "INSTANT PAUSE/INSTANT PLAY: Music automatically pauses when headphones are taken off and starts again when they are put back on."
+  ],
+  "related_products": [
+    {
+      "position": 1,
+      "asin": "B0HFB8N519",
+      "title": "Sony WH-1000XM4C (M4 2nd Gen) Wireless Noise Cancelling Headphones, Black | 1000X Noise Cancelling, Hi-Res Sound, 10-Band EQ, Lightweight & Comfortable, Foldable, Clear Calls, Up to 27 Hrs of Battery",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTU0ODYxMjUwMjEwMjo6Ojo&url=%2Fdp%2FB0HFB8N519%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0HFB8N519%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0HFB8N519/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0HFB8N519&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/61j8fZkKeoL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.4,
+      "reviews": 343,
+      "discount": "-41%",
+      "price": "$178.00",
+      "extracted_price": 178.0,
+      "old_price": "$299.99",
+      "extracted_old_price": 299.99,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 2,
+      "asin": "B0H97W3QL8",
+      "title": "Nothing Headphone (1) Pro Noise Cancelling Headphone, Triple Driver, Hi-Res | Studio-level tuning, Flat EQ, Adaptive ANC, Spatial Audio, 10-Mics, 68H Playback, USB-C Lossless Audio, Bluetooth 6.1, White",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTYyMzU3NTE5ODIwMjo6Ojo&url=%2Fdp%2FB0H97W3QL8%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0H97W3QL8%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0H97W3QL8/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0H97W3QL8&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/7148VZXnYeL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.5,
+      "reviews": 101,
+      "discount": "-20%",
+      "price": "$319.00",
+      "extracted_price": 319.0,
+      "old_price": "$399.00",
+      "extracted_old_price": 399.0,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 3,
+      "asin": "B0B349KKSV",
+      "title": "Bowers & Wilkins Px8 Over-Ear Wireless Headphones, Tan | Advanced Active Noise Cancellation, 30-Hour Battery Life, 15-Min Quick Charging",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTY2MzkwMjIxNDQwMjo6Ojo&url=%2Fdp%2FB0B349KKSV%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0B349KKSV%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0B349KKSV/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0B349KKSV&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/51-U729CryL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.2,
+      "reviews": 2408,
+      "discount": "-21%",
+      "price": "$449.00",
+      "extracted_price": 449.0,
+      "old_price": "$566.89",
+      "extracted_old_price": 566.89,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 4,
+      "asin": "B0FDKQ2FG6",
+      "title": "Bose QuietComfort Ultra Bluetooth Headphones (2nd Gen), Wireless Headphones with Spatial Audio, Over Ear Noise Cancelling with Mic, Up to 30 Hours of Play time, Driftwood Sand - Limited Edition",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTIyNjUxNTY5NjQwMjo6Ojo&url=%2Fdp%2FB0FDKQ2FG6%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0FDKQ2FG6%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0FDKQ2FG6/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0FDKQ2FG6&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/61ZdqSyNpwL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.2,
+      "reviews": 3436,
+      "discount": "-22%",
+      "price": "$349.00",
+      "extracted_price": 349.0,
+      "old_price": "$449.00",
+      "extracted_old_price": 449.0,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 5,
+      "asin": "B0GLMHCQ7P",
+      "title": "JBL Live 780NC(2026): Wireless Over-Ear Noise Cancelling Headphones (Green) | JBL Signature Sound with Hi-Res Audio, True Adaptive Noise Cancelling 2.0, & up to 80 hours (or up to 50 with ANC on)",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTY5OTM5MDM4MjIwMjo6Ojo&url=%2Fdp%2FB0GLMHCQ7P%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0GLMHCQ7P%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0GLMHCQ7P/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GLMHCQ7P&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/71l7Q4fec0L._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.3,
+      "reviews": 238,
+      "discount": "-48%",
+      "price": "$129.95",
+      "extracted_price": 129.95,
+      "old_price": "$249.95",
+      "extracted_old_price": 249.95,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 6,
+      "asin": "B0CYHGTMNH",
+      "title": "Sonos Ace Noise Cancelling Bluetooth Over-Ear Headphones - Black | Dolby Atmos | 30-Hr Battery, 3-Min Fast Charge | Spatial Audio | Lossless Audio | TV Audio Swap from Sonos Soundbars",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMDI1ODk4MzQxMjUwMjo6Ojo&url=%2Fdp%2FB0CYHGTMNH%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0CYHGTMNH%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0CYHGTMNH/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0CYHGTMNH&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/513zhkvTfQL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.3,
+      "reviews": 1391,
+      "discount": "-34%",
+      "price": "$229.00",
+      "extracted_price": 229.0,
+      "old_price": "$349.00",
+      "extracted_old_price": 349.0,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 7,
+      "asin": "B0GMV6MYHG",
+      "title": "JBL Tune 730BT (2026): Wireless Over-Ear Headphones Bluetooth® 6.0 (Blue) | Powerful JBL Pure Bass Sound, 2 beamforming mics for perfect calls, Up to 76 hours (45hrs Talk time) & Multi-point connection",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTQ2MzA3ODY1NzMwMjo6Ojo&url=%2Fdp%2FB0GMV6MYHG%2Fref%3Dsspa_dk_detail_6%3Fpsc%3D1%26pd_rd_i%3DB0GMV6MYHG%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+      "link_clean": "https://www.amazon.com/dp/B0GMV6MYHG/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GMV6MYHG&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Amazon's Choice",
+        "Limited time deal"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/81JANeYgalL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.5,
+      "reviews": 506,
+      "discount": "-50%",
+      "price": "$44.95",
+      "extracted_price": 44.95,
+      "old_price": "$89.95",
+      "extracted_old_price": 89.95,
+      "delivery": [
+        "FREE delivery Dec 26 - 28"
+      ]
+    },
+    {
+      "position": 8,
+      "asin": "B0GJ6ZQF4T",
+      "title": "Sony WH-1000XM6 Wireless Noise Canceling Headphones (Blue) (Blue) Bundle | For Music & Calls | Bluetooth | Hi-Res Audio | 30-Hour Battery | MicroFiber Cleaning Cloth",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDExNDg2NzAyODkzMDI6Ojo6&url=%2Fdp%2FB0GJ6ZQF4T%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0GJ6ZQF4T%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0GJ6ZQF4T/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GJ6ZQF4T&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "thumbnail": "https://m.media-amazon.com/images/I/71N2YNXrl7L._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.3,
+      "reviews": 36,
+      "price": "$454.95",
+      "extracted_price": 454.95,
+      "delivery": [
+        "FREE delivery Wed, Dec 16"
+      ]
+    },
+    {
+      "position": 9,
+      "asin": "B0FV4WGQLZ",
+      "title": "Sony WH-1000XM6 The Best Noise Canceling Wireless Headphones, HD NC Processor QN3, 12 Microphones, Adaptive NC Optimizer, Mastered by Engineers, Studio-Quality, 30-Hour Battery with Deco Guide Bundle",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDE3MjM3NzQwMjYxMDI6Ojo6&url=%2Fdp%2FB0FV4WGQLZ%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0FV4WGQLZ%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0FV4WGQLZ/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0FV4WGQLZ&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "thumbnail": "https://m.media-amazon.com/images/I/61l-9aIp2EL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.5,
+      "reviews": 288,
+      "discount": "-17%",
+      "price": "$378.00",
+      "extracted_price": 378.0,
+      "old_price": "$458.00",
+      "extracted_old_price": 458.0,
+      "delivery": [
+        "FREE delivery Wed, Dec 16"
+      ]
+    },
+    {
+      "position": 10,
+      "asin": "B0GKHZNWRX",
+      "title": "Sony WH-1000XM6-SILVER Wireless Noise Cancelling Headphones with a 3 Year Amber Protection Plan (2025)",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDEyMjMzMDY0NTI2MDI6Ojo6&url=%2Fdp%2FB0GKHZNWRX%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0GKHZNWRX%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0GKHZNWRX/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GKHZNWRX&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "thumbnail": "https://m.media-amazon.com/images/I/61+65WnxQSL._AC_UF480,480_SR480,480_.jpg",
+      "discount": "-22%",
+      "price": "$379.99",
+      "extracted_price": 379.99,
+      "old_price": "$489.99",
+      "extracted_old_price": 489.99,
+      "delivery": [
+        "FREE delivery Wed, Dec 16"
+      ]
+    },
+    {
+      "position": 11,
+      "asin": "B0G6HLWS6Q",
+      "title": "Sony WF-1000XM6 The Best Noise Cancelling Wireless Earbuds, Black | Truly Wireless Headphones, Studio-Quality, HD NC Processor QN3e, Ultra Clear Calls, Up to 24 Hours of Battery, Bluetooth",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDExNzE5MjgzNDQzMDI6Ojo6&url=%2Fdp%2FB0G6HLWS6Q%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0G6HLWS6Q%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0G6HLWS6Q/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0G6HLWS6Q&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "thumbnail": "https://m.media-amazon.com/images/I/510BLsOyvIL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 3.6,
+      "reviews": 962,
+      "discount": "-25%",
+      "price": "$248.00",
+      "extracted_price": 248.0,
+      "old_price": "$329.99",
+      "extracted_old_price": 329.99,
+      "delivery": [
+        "FREE delivery Sat, Dec 19"
+      ]
+    },
+    {
+      "position": 12,
+      "asin": "B0863TXGM3",
+      "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones, Black",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDAxMTE0MjcxNjY2MDI6Ojo6&url=%2Fdp%2FB0863TXGM3%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0863TXGM3%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0863TXGM3/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0863TXGM3&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "thumbnail": "https://m.media-amazon.com/images/I/61oqO1AMbdL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.6,
+      "reviews": 62661,
+      "price": "$398.00",
+      "extracted_price": 398.0,
+      "delivery": [
+        "FREE delivery Wed, Dec 16"
+      ]
+    },
+    {
+      "position": 13,
+      "asin": "B0GP8JB11X",
+      "title": "Sony WF-1000XM5 True Wireless Noise Canceling Earbuds (Black) Hi-Res Audio, Bluetooth 5.3, Adaptive ANC, Built-in Microphone with Goby Labs Cleaner and Microfiber Cloth Bundle",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDExNzkyNzAwMDQ2MDI6Ojo6&url=%2Fdp%2FB0GP8JB11X%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0GP8JB11X%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0GP8JB11X/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GP8JB11X&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "thumbnail": "https://m.media-amazon.com/images/I/7172uzzfAOL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 3.2,
+      "reviews": 18,
+      "price": "$328.00",
+      "extracted_price": 328.0,
+      "delivery": [
+        "FREE delivery Wed, Dec 16"
+      ]
+    },
+    {
+      "position": 14,
+      "asin": "B0D1SSPZJX",
+      "title": "Sony ULT WEAR Noise Canceling Wireless Headphones with Alexa Built-in, Massive Bass Comfortable Design, Black WHULT900N/B Bundle with Pro Audio Headphone Stand + Microfiber Cloth",
+      "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDE3MjM3NzQwMjY2MDI6Ojo6&url=%2Fdp%2FB0D1SSPZJX%2Fref%3Dsspa_dk_detail_6%3Fpsc%3D1%26pd_rd_i%3DB0D1SSPZJX%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+      "link_clean": "https://www.amazon.com/dp/B0D1SSPZJX/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0D1SSPZJX&device=desktop&engine=amazon_product",
+      "sponsored": true,
+      "badges": [
+        "Amazon's Choice"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/71h-HH9TAfL._AC_UF480,480_SR480,480_.jpg",
+      "rating": 4.2,
+      "reviews": 53,
+      "delivery": [
+        "FREE delivery Thu, Dec 17"
+      ]
+    }
+  ],
+  "related_product_sections": [
+    {
+      "title": "Deals on related products",
+      "items": [
+        {
+          "position": 1,
+          "asin": "B0HFB8N519",
+          "title": "Sony WH-1000XM4C (M4 2nd Gen) Wireless Noise Cancelling Headphones, Black | 1000X Noise Cancelling, Hi-Res Sound, 10-Band EQ, Lightweight & Comfortable, Foldable, Clear Calls, Up to 27 Hrs of Battery",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTU0ODYxMjUwMjEwMjo6Ojo&url=%2Fdp%2FB0HFB8N519%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0HFB8N519%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0HFB8N519/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0HFB8N519&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/61j8fZkKeoL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.4,
+          "reviews": 343,
+          "discount": "-41%",
+          "price": "$178.00",
+          "extracted_price": 178.0,
+          "old_price": "$299.99",
+          "extracted_old_price": 299.99,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 2,
+          "asin": "B0H97W3QL8",
+          "title": "Nothing Headphone (1) Pro Noise Cancelling Headphone, Triple Driver, Hi-Res | Studio-level tuning, Flat EQ, Adaptive ANC, Spatial Audio, 10-Mics, 68H Playback, USB-C Lossless Audio, Bluetooth 6.1, White",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTYyMzU3NTE5ODIwMjo6Ojo&url=%2Fdp%2FB0H97W3QL8%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0H97W3QL8%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0H97W3QL8/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0H97W3QL8&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/7148VZXnYeL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.5,
+          "reviews": 101,
+          "discount": "-20%",
+          "price": "$319.00",
+          "extracted_price": 319.0,
+          "old_price": "$399.00",
+          "extracted_old_price": 399.0,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 3,
+          "asin": "B0B349KKSV",
+          "title": "Bowers & Wilkins Px8 Over-Ear Wireless Headphones, Tan | Advanced Active Noise Cancellation, 30-Hour Battery Life, 15-Min Quick Charging",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTY2MzkwMjIxNDQwMjo6Ojo&url=%2Fdp%2FB0B349KKSV%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0B349KKSV%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0B349KKSV/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0B349KKSV&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/51-U729CryL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.2,
+          "reviews": 2408,
+          "discount": "-21%",
+          "price": "$449.00",
+          "extracted_price": 449.0,
+          "old_price": "$566.89",
+          "extracted_old_price": 566.89,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 4,
+          "asin": "B0FDKQ2FG6",
+          "title": "Bose QuietComfort Ultra Bluetooth Headphones (2nd Gen), Wireless Headphones with Spatial Audio, Over Ear Noise Cancelling with Mic, Up to 30 Hours of Play time, Driftwood Sand - Limited Edition",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTIyNjUxNTY5NjQwMjo6Ojo&url=%2Fdp%2FB0FDKQ2FG6%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0FDKQ2FG6%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0FDKQ2FG6/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0FDKQ2FG6&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/61ZdqSyNpwL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.2,
+          "reviews": 3436,
+          "discount": "-22%",
+          "price": "$349.00",
+          "extracted_price": 349.0,
+          "old_price": "$449.00",
+          "extracted_old_price": 449.0,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 5,
+          "asin": "B0GLMHCQ7P",
+          "title": "JBL Live 780NC(2026): Wireless Over-Ear Noise Cancelling Headphones (Green) | JBL Signature Sound with Hi-Res Audio, True Adaptive Noise Cancelling 2.0, & up to 80 hours (or up to 50 with ANC on)",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTY5OTM5MDM4MjIwMjo6Ojo&url=%2Fdp%2FB0GLMHCQ7P%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0GLMHCQ7P%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0GLMHCQ7P/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GLMHCQ7P&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/71l7Q4fec0L._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.3,
+          "reviews": 238,
+          "discount": "-48%",
+          "price": "$129.95",
+          "extracted_price": 129.95,
+          "old_price": "$249.95",
+          "extracted_old_price": 249.95,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 6,
+          "asin": "B0CYHGTMNH",
+          "title": "Sonos Ace Noise Cancelling Bluetooth Over-Ear Headphones - Black | Dolby Atmos | 30-Hr Battery, 3-Min Fast Charge | Spatial Audio | Lossless Audio | TV Audio Swap from Sonos Soundbars",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMDI1ODk4MzQxMjUwMjo6Ojo&url=%2Fdp%2FB0CYHGTMNH%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0CYHGTMNH%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0CYHGTMNH/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0CYHGTMNH&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/513zhkvTfQL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.3,
+          "reviews": 1391,
+          "discount": "-34%",
+          "price": "$229.00",
+          "extracted_price": 229.0,
+          "old_price": "$349.00",
+          "extracted_old_price": 349.0,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 7,
+          "asin": "B0GMV6MYHG",
+          "title": "JBL Tune 730BT (2026): Wireless Over-Ear Headphones Bluetooth® 6.0 (Blue) | Powerful JBL Pure Bass Sound, 2 beamforming mics for perfect calls, Up to 76 hours (45hrs Talk time) & Multi-point connection",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo1MDY5MTczMDU5MzgxMDg1OjE3OTcyOTQzOTY6c3BfZGV0YWlsX3RoZW1hdGljOjMwMTQ2MzA3ODY1NzMwMjo6Ojo&url=%2Fdp%2FB0GMV6MYHG%2Fref%3Dsspa_dk_detail_6%3Fpsc%3D1%26pd_rd_i%3DB0GMV6MYHG%26pd_rd_w%3DiT4Yz%26content-id%3Damzn1.sym.3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_p%3D3bc66c0a-cc61-4816-aa2d-e53327eaddb6%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM",
+          "link_clean": "https://www.amazon.com/dp/B0GMV6MYHG/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GMV6MYHG&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Amazon's Choice",
+            "Limited time deal"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/81JANeYgalL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.5,
+          "reviews": 506,
+          "discount": "-50%",
+          "price": "$44.95",
+          "extracted_price": 44.95,
+          "old_price": "$89.95",
+          "extracted_old_price": 89.95,
+          "delivery": [
+            "FREE delivery Dec 26 - 28"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Explore more from Sony",
+      "items": [
+        {
+          "position": 1,
+          "asin": "B0GJ6ZQF4T",
+          "title": "Sony WH-1000XM6 Wireless Noise Canceling Headphones (Blue) (Blue) Bundle | For Music & Calls | Bluetooth | Hi-Res Audio | 30-Hour Battery | MicroFiber Cleaning Cloth",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDExNDg2NzAyODkzMDI6Ojo6&url=%2Fdp%2FB0GJ6ZQF4T%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0GJ6ZQF4T%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0GJ6ZQF4T/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GJ6ZQF4T&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "thumbnail": "https://m.media-amazon.com/images/I/71N2YNXrl7L._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.3,
+          "reviews": 36,
+          "price": "$454.95",
+          "extracted_price": 454.95,
+          "delivery": [
+            "FREE delivery Wed, Dec 16"
+          ]
+        },
+        {
+          "position": 2,
+          "asin": "B0FV4WGQLZ",
+          "title": "Sony WH-1000XM6 The Best Noise Canceling Wireless Headphones, HD NC Processor QN3, 12 Microphones, Adaptive NC Optimizer, Mastered by Engineers, Studio-Quality, 30-Hour Battery with Deco Guide Bundle",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDE3MjM3NzQwMjYxMDI6Ojo6&url=%2Fdp%2FB0FV4WGQLZ%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0FV4WGQLZ%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0FV4WGQLZ/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0FV4WGQLZ&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "thumbnail": "https://m.media-amazon.com/images/I/61l-9aIp2EL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.5,
+          "reviews": 288,
+          "discount": "-17%",
+          "price": "$378.00",
+          "extracted_price": 378.0,
+          "old_price": "$458.00",
+          "extracted_old_price": 458.0,
+          "delivery": [
+            "FREE delivery Wed, Dec 16"
+          ]
+        },
+        {
+          "position": 3,
+          "asin": "B0GKHZNWRX",
+          "title": "Sony WH-1000XM6-SILVER Wireless Noise Cancelling Headphones with a 3 Year Amber Protection Plan (2025)",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDEyMjMzMDY0NTI2MDI6Ojo6&url=%2Fdp%2FB0GKHZNWRX%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0GKHZNWRX%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0GKHZNWRX/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GKHZNWRX&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "thumbnail": "https://m.media-amazon.com/images/I/61+65WnxQSL._AC_UF480,480_SR480,480_.jpg",
+          "discount": "-22%",
+          "price": "$379.99",
+          "extracted_price": 379.99,
+          "old_price": "$489.99",
+          "extracted_old_price": 489.99,
+          "delivery": [
+            "FREE delivery Wed, Dec 16"
+          ]
+        },
+        {
+          "position": 4,
+          "asin": "B0G6HLWS6Q",
+          "title": "Sony WF-1000XM6 The Best Noise Cancelling Wireless Earbuds, Black | Truly Wireless Headphones, Studio-Quality, HD NC Processor QN3e, Ultra Clear Calls, Up to 24 Hours of Battery, Bluetooth",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDExNzE5MjgzNDQzMDI6Ojo6&url=%2Fdp%2FB0G6HLWS6Q%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0G6HLWS6Q%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0G6HLWS6Q/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0G6HLWS6Q&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "thumbnail": "https://m.media-amazon.com/images/I/510BLsOyvIL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 3.6,
+          "reviews": 962,
+          "discount": "-25%",
+          "price": "$248.00",
+          "extracted_price": 248.0,
+          "old_price": "$329.99",
+          "extracted_old_price": 329.99,
+          "delivery": [
+            "FREE delivery Sat, Dec 19"
+          ]
+        },
+        {
+          "position": 5,
+          "asin": "B0863TXGM3",
+          "title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones, Black",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDAxMTE0MjcxNjY2MDI6Ojo6&url=%2Fdp%2FB0863TXGM3%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0863TXGM3%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0863TXGM3/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0863TXGM3&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "thumbnail": "https://m.media-amazon.com/images/I/61oqO1AMbdL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.6,
+          "reviews": 62661,
+          "price": "$398.00",
+          "extracted_price": 398.0,
+          "delivery": [
+            "FREE delivery Wed, Dec 16"
+          ]
+        },
+        {
+          "position": 6,
+          "asin": "B0GP8JB11X",
+          "title": "Sony WF-1000XM5 True Wireless Noise Canceling Earbuds (Black) Hi-Res Audio, Bluetooth 5.3, Adaptive ANC, Built-in Microphone with Goby Labs Cleaner and Microfiber Cloth Bundle",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDExNzkyNzAwMDQ2MDI6Ojo6&url=%2Fdp%2FB0GP8JB11X%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0GP8JB11X%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0GP8JB11X/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0GP8JB11X&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "thumbnail": "https://m.media-amazon.com/images/I/7172uzzfAOL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 3.2,
+          "reviews": 18,
+          "price": "$328.00",
+          "extracted_price": 328.0,
+          "delivery": [
+            "FREE delivery Wed, Dec 16"
+          ]
+        },
+        {
+          "position": 7,
+          "asin": "B0D1SSPZJX",
+          "title": "Sony ULT WEAR Noise Canceling Wireless Headphones with Alexa Built-in, Massive Bass Comfortable Design, Black WHULT900N/B Bundle with Pro Audio Headphone Stand + Microfiber Cloth",
+          "link": "https://www.amazon.com/sspa/click?ie=UTF8&spc=MToyNjM5NzA1NzkwNzAwMzE1OjE3OTcyOTQzOTY6c3BfZGV0YWlsMjozMDE3MjM3NzQwMjY2MDI6Ojo6&url=%2Fdp%2FB0D1SSPZJX%2Fref%3Dsspa_dk_detail_6%3Fpsc%3D1%26pd_rd_i%3DB0D1SSPZJX%26pd_rd_w%3D2zjzT%26content-id%3Damzn1.sym.4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_p%3D4a7f44df-467c-45a1-af5f-91661a6df2f9%26pf_rd_r%3DHTA0YF5KTS53ETF9F35Q%26pd_rd_wg%3DFxvsg%26pd_rd_r%3Dec6d950a-3224-4cb5-8ce6-72ce802920aa%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy",
+          "link_clean": "https://www.amazon.com/dp/B0D1SSPZJX/",
+          "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0D1SSPZJX&device=desktop&engine=amazon_product",
+          "sponsored": true,
+          "badges": [
+            "Amazon's Choice"
+          ],
+          "thumbnail": "https://m.media-amazon.com/images/I/71h-HH9TAfL._AC_UF480,480_SR480,480_.jpg",
+          "rating": 4.2,
+          "reviews": 53,
+          "delivery": [
+            "FREE delivery Thu, Dec 17"
+          ]
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "position": 1,
+      "title": "Sony WH-1000XM5 vs 1000XM4 vs Airpods Max Microphone Test!",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3169fd30-6caa-4f3b-a894-350bf346a4ce/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/81LmqfJE9ML.jpg",
+      "duration": "2:42",
+      "vendor": "CEONTHEMAKING",
+      "vendor_thumbnail": "https://m.media-amazon.com/images/I/A1NyqgyW1UL._CR0,137,1536,1536_._FMjpg_._SL34_.jpg",
+      "date": "May 22, 2022"
+    },
+    {
+      "position": 2,
+      "title": "Sony WH 1000XM5 ANC Headphones! Excellent All-Around!",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/19f6bd03-cf02-4a8a-a073-5c3bc7f10c6e/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/61guLp3KDtL.jpg",
+      "duration": "0:30",
+      "vendor": "Tech Moe",
+      "vendor_thumbnail": "https://m.media-amazon.com/images/I/41fwefwXQZL._CR0,0,288,288_._FMjpg_._SL34_.jpg",
+      "date": "Dec 21, 2022"
+    },
+    {
+      "position": 3,
+      "title": "Bose QC Headphones Vs Sony 1000XM5 Vs Sony 1000XM4",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2e0adac8-b283-4a87-9822-ef3127c0bf82/default.vertical.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/71MHaiE9ZRL.jpg",
+      "duration": "0:54",
+      "vendor": "GYMCADDY",
+      "vendor_thumbnail": "https://images-na.ssl-images-amazon.com/images/S/influencer-profile-image-prod/logo/gymcaddy_1688703420286_original._FMjpg_._SL34_.jpeg",
+      "date": "Mar 6, 2024"
+    },
+    {
+      "position": 4,
+      "title": "Wireless noise canceling headphones",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/40bb378e-acb0-4aa5-8609-b1169636490e/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/41ZromYF3RL.jpg",
+      "duration": "0:27",
+      "vendor": "Dee’s Review",
+      "vendor_thumbnail": "https://images-na.ssl-images-amazon.com/images/S/influencer-profile-image-prod/logo/influencer-0f58142e_1688917539963_original._FMjpg_._SL34_.jpeg",
+      "date": "Jan 14, 2024"
+    },
+    {
+      "position": 5,
+      "title": "Eksa Vs Sony Wireless Headpones",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2851b244-c35c-46a7-9b31-7a15d0f75414/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/A1XVSxXSI7L.jpg",
+      "duration": "6:19",
+      "vendor": "Eamonn Reviews",
+      "vendor_thumbnail": "https://m.media-amazon.com/images/I/71-1xp4QTqL._CR0,0,1025,1025_._FMjpg_._SL34_.jpg",
+      "date": "May 10, 2026"
+    },
+    {
+      "position": 6,
+      "title": "Sony WH-1000XM5 Noise Canceling Headphones",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0d6aeee9-b40b-4c4e-bb0d-942c9c77941a/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/A19w9oN1KvL.png",
+      "duration": "1:32",
+      "vendor": "Jenna Ezarik",
+      "vendor_thumbnail": "https://images-na.ssl-images-amazon.com/images/S/influencer-profile-image-prod/logo/itsmejennae_1618534975149_original._CR36,0,844,844_._FMjpg_._SL34_.png",
+      "date": "Jul 11, 2022"
+    },
+    {
+      "position": 7,
+      "title": "Sony WH-1000XM5 vs F-15 FIGHTER JET (ANC Test)",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/48852ac0-b194-4253-a01a-3aa2ef7d1823/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/A1uakpUjUoL.png",
+      "duration": "3:26",
+      "vendor": "Aaron X Loud and Wireless",
+      "vendor_thumbnail": "https://m.media-amazon.com/images/I/41eO-hpwfyL._CR0,0,285,285_._FMjpg_._SL34_.jpg",
+      "date": "Jul 1, 2022"
+    },
+    {
+      "position": 8,
+      "title": "Sony 1000xm5 and Bose QC45 Revew #thisorthat",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4b4985f0-d87b-4441-b504-8648dc530751/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/A1GBEpNQV-L.jpg",
+      "duration": "3:05",
+      "vendor": "Tools. Electro. DIY",
+      "vendor_thumbnail": "https://images-na.ssl-images-amazon.com/images/S/influencer-profile-image-prod/logo/fastunboxer_1614355395424_original._CR0,0,2560,2560_._FMjpg_._SL34_.png",
+      "date": "Sep 21, 2023"
+    },
+    {
+      "position": 9,
+      "title": "Sony WH-1000XM5 Headphones: Now Even Harder To Beat",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c7b39674-ac49-4406-b17d-b120a6392ee3/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/91hPUXfnB5L.png",
+      "duration": "5:03",
+      "vendor": "TechGuySmartBuy",
+      "vendor_thumbnail": "https://m.media-amazon.com/images/I/21O5kkA0mIL._CR0,0,209,209_._FMjpg_._SL34_.jpg",
+      "date": "Jul 31, 2022"
+    },
+    {
+      "position": 10,
+      "title": "Important Things to Know Before Buying Sony WH-1000XM5",
+      "link": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2072f588-0ddd-42d0-a9bc-1bfdba413b5a/default.jobtemplate.hls.m3u8",
+      "thumbnail": "https://m.media-amazon.com/images/I/91tTBDbTEnL.png",
+      "duration": "7:49",
+      "vendor": "Marcus Stone",
+      "vendor_thumbnail": "https://images-na.ssl-images-amazon.com/images/S/influencer-profile-image-prod/logo/marcusstone_1666805724010_original._CR285,57,488,489_._FMjpg_._SL34_.jpeg",
+      "date": "Feb 13, 2023"
+    }
+  ],
+  "product_description": [
+    {
+      "position": 1,
+      "title": "WH-1000XM5",
+      "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/83c25ddd-de26-4027-affb-f392ea490c08.__CR0,0,1464,600_PT0_SX1464_V1___.jpg"
+    },
+    {
+      "position": 2
+    },
+    {
+      "position": 3
+    },
+    {
+      "position": 4
+    },
+    {
+      "position": 5
+    },
+    {
+      "position": 6
+    },
+    {
+      "position": 7
+    }
+  ],
+  "product_details": {
+    "brand_name": "Sony",
+    "model_number": "XM5BK",
+    "model_name": "WH-1000XM5",
+    "built_in_media": "Headphone cable (approx. 1.2 m (47.25 in.)), Headphones, Protective Case, USB Type-C cable (USB-A to USB-C) (approx. 20 cm (7.88 in.))",
+    "age_range_description": "Adult",
+    "warranty_description": "1 year",
+    "customer_package_type": "FFP",
+    "number_of_items": "1",
+    "series_number": "5",
+    "item_highlight": "Auto NC Optimizer, Up to 30 Hrs of Battery, Carrying Case, Crystal Clear Calls, Touch Control, Multipoint Connection",
+    "generation": "5",
+    "global_trade_identification_number": "04548736132627",
+    "number_of_packs": "1",
+    "manufacturer": "Sony",
+    "external_testing_certification": "ANATEL: 096692409568/ Modelo: X-M5",
+    "item_type_name": "BLUETOOTH HEADPHONES",
+    "mfr_part_number": "WH1000XM5/B",
+    "best_sellers_rank": [
+      {
+        "text": "#2,398 in Electronics (See Top 100 in Electronics)",
+        "extracted_rank": 2398,
+        "link": "https://www.amazon.com/gp/bestsellers/electronics/ref=pd_zg_ts_electronics",
+        "link_text": "See Top 100 in Electronics"
+      },
+      {
+        "text": "#137 in Over-Ear Headphones",
+        "extracted_rank": 137,
+        "link": "https://www.amazon.com/gp/bestsellers/electronics/12097479011/ref=pd_zg_hrsr_electronics",
+        "link_text": "Over-Ear Headphones"
+      }
+    ],
+    "asin": "B09XS7JWHH",
+    "customer_reviews": "4.2 out of 5 stars",
+    "rating": 4.2,
+    "reviews": 20527,
+    "headphones_ear_placement": "Over Ear",
+    "headphone_folding_features": "Over Ear",
+    "earpiece_shape": "Oval",
+    "color": "Black",
+    "style_name": "Headphones",
+    "carrying_case_color": "Black",
+    "theme": "Video Game",
+    "item_weight": "8.8 ounces",
+    "unit_count": "1 Count",
+    "carrying_case_battery_average_life": "30 hours",
+    "impedance": "48 ohm",
+    "noise_control": "Active Noise Cancellation",
+    "frequency_response": "2.4 GHz",
+    "sensitivity": "102 db",
+    "audio_driver_type": "Dynamic Driver",
+    "audio_latency": "200 milliseconds",
+    "audio_driver_size": "30 millimeters",
+    "noise_control_features": "Active Noise Cancellation",
+    "frequency_range": "2.4 GHz",
+    "enclosure_material": "Faux Leather",
+    "specific_uses_for_product": "Business, Entertainment, Travel",
+    "antenna_location": "Exercising, Office Meetings",
+    "compatible_devices": "Desktops, Laptops, Smart Speaker, Tablets, Telephones",
+    "cable_features": "Detachable",
+    "water_resistance_level": "Not Water Resistant",
+    "carrying_case_material": "plastic",
+    "additional_features": "8 microphones, Adjustable Headband, Auto Noise Canceling Optimizer, Carrying Case, Detachable Cable, Lightweight, Microphone Included, Multipoint Pairing, Multipoint connection, Noise Cancellation, Rechargeable Battery, Touch Control, Volume Control, Wearing Detection",
+    "headphone_jack": "3.5 mm Jack",
+    "connectivity_technology": "Bluetooth",
+    "wireless_technology": "Bluetooth",
+    "bluetooth_range": "10 meters",
+    "bluetooth_version": "5.2",
+    "hardware_interface": "3.5mm Audio, USB Type C",
+    "input_device_interface": "Bluetooth, Audio jack",
+    "control_type": "Touch Control",
+    "control_method": "Touch",
+    "controller_type": "Bluetooth",
+    "battery_charge_time": "3.5 hours",
+    "battery_average_life": "20 hours"
+  },
+  "sponsored_brands": [
+    {
+      "position": 1,
+      "asin": "B0D41JQTF8",
+      "title": "Edifier W800BT Pro Hybrid Active Noise Cancelling Headphones - Hi-Res Audio - AI Call Noise Cancellation - 45H Playtime - Fast Charging - Foldable - Wireless Over-Ear Bluetooth 5.4 Headphones - Black",
+      "link": "https://aax-us-east-retail-direct.amazon.com/x/c/JBqBnocEezIWPq5meMFYFKMAAAGidxgUSQEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICCSmV1i/clv1c_ek-wBXfyFcbWrkm-pvuUew-uwb63TgPdsJYLIEP31Tow68m-ZtivtgM7mw_eJ56U-VY_yQCpnRX5q5qc9iBcEGTi7YGHEwIQcOqp77Vi7I666zNEo0H2SXR4YPB53K1iTEMJn_HyOi4_h5l1725Ps1CboMGUniEicqTxQju-pLa-zpPPqASp_3mUt69jHCN-E5ya4HMTz2cbdeb7ZNrkt2wV3A9PfMmf-wysIouDiQPow_6S6GF_M9p3LZLKSGk6qKaOcdlcjXXApRnmJAuS3fj5W6KG_Q7yrNWUnObD1K6INzTk8sa-c81lxRfT1ejqRfAsps8z2G_EVvf2OxNWSGyzdss6qxifHe7Zq2KxOj07GQr0S2dlbonpGS_OsIzE5hiIVM50FkkLOA-xfL-HidPffhvxys6di-tYE-rvG8j5at2_3JUOo_M2j0GUw8bsp6TkDEKwD8n8aRnI8PUFjZnzYUPSXniA56m2813cqXTKd2HJGMB4ryx3LcCE99iT11KeRoN7OC71e8oMb40qwe6lmCgnw4RXljhUCNf-0joPnidltHLCWncaSyWdi6jlCVtX88F8MhqWj6mDE51sGxSBLEg4vp2PMb7uUcFZP6MjESmLeNnLbLHMtRQ4gt_OghpXXLIRIrKIJYj7JuuPXswYpCK8_b1WxrrQcvnD6Uz8qR56dqaI6wE31jZKJ4vfPZNmZ4EsDAWdQBb54kxBPYRI056if8Ybt8ccfT1J0n0XHaP7QkYGxw5VycnJcuxpuKao40621emqDYmCPpiaqJAFTH0g7gH0r2iA2cg8iNGYZwCe2b194A55hpB1g9ztVIlN09naxmsGOJJajLuFXYS6RY5FliGOI60aUQ0nHdisCmoF2Or_hXOtHQ75gbH_balIQfAFyMadAI4k-NDqnmwKR6k9tA5XWd7X8_9mWhxs5T-415h9u_pjH6MaogmkuhRp7B2fWIT7NyECk_FfKIfaufTOsq5nX8r3bFW7iKWZDHXfQYzrMm_eq3KETbBIZuCQ-Sh0M0h9ik3QNWuhohmL_kH7-VaXWg0DKbrH1kuJGGpsyV8oCjHtuv65EQtQxvua3qjG90iISsaxE3XgLgiCcQz8FGU7-U9yVXyqMn7IETORw3dh6-tM1No35bKK7voKXGF5cPaDvgyfloLj5fCy-nc4UZ3kVrwAJTVTjDmFB162st9q4h1d1vA7p5nn1CgpW8Arp25XyVXX_C2jhZP9bZmbD2Jfw_iCjwmVQFQVnWkBsQNQZbCVeMs4pj1J7QIpMWsQekQ9oEvUawW6B1kYVrhk-7RkuwuM_ZZjVQ3N4kqzQs8S6NtjDQM7hHAEuRR_wYD8OR_KYI5i6eTD4nbGz7IPlDM58zoS3fRHHSZ3LaAaly86r68kDfBC4NWGx9vvv6V3TLK2ws5MLZpLBlFt1Foeltqfc4u8NBDvFlCOULlW6Fa0nQLdt7f67fDb4Ui2JFmw8SBdcd31KPVRlb18Vrd8g9PIRc153j6FR9XM8yfXoXovFj-B8Jys-hRUuTibyUO72I5yuGcHlSwiA3njbxTZ8pFz7Dn0pxsvnf4zDIkfUS1G6qTEDor1pyV-72oEIBoYqtefObTFfmEOueTOH6OInjhT_A/https://www.amazon.com/dp/B0D41JQTF8/?_encoding=UTF8&pd_rd_i=B0D41JQTF8&pd_rd_i=B0D41JQTF8&ref_=sbx_be_s_sparkle_ssd_cta&pd_rd_w=7CpA6&content-id=amzn1.sym.fa4d7e30-5733-44d5-9cba-72415812908c&pf_rd_p=fa4d7e30-5733-44d5-9cba-72415812908c&pf_rd_r=HTA0YF5KTS53ETF9F35Q&pd_rd_wg=Fxvsg&pd_rd_r=ec6d950a-3224-4cb5-8ce6-72ce802920aa",
+      "link_clean": "https://www.amazon.com/dp/B0D41JQTF8/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0D41JQTF8&device=desktop&engine=amazon_product",
+      "thumbnail": "https://m.media-amazon.com/images/I/31aOjT1kPmL._AC_SR100,100_QL65_.jpg",
+      "video": {
+        "link": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/1b9c18ab-1f7f-4adf-b35e-4266d3fb16f9.mp4/productVideoOptimized.mp4",
+        "thumbnail": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/1b9c18ab-1f7f-4adf-b35e-4266d3fb16f9.mp4/r/THUMBNAIL_360P_FRAME_3_CAPTURE_2.JPG"
+      },
+      "rating": 4.2,
+      "reviews": 1257,
+      "price": "$39.99",
+      "extracted_price": 39.99,
+      "old_price": "$49.99",
+      "extracted_old_price": 49.99
+    },
+    {
+      "position": 2,
+      "asin": "B0CFV9XR2Q",
+      "title": "Picun B8 Wireless Bluetooth Headphones, 120H Playtime, 3EQ Modes, Black | Over-Ear, Built-in Microphone, Multipoint Connection, Foldable, Button & Touch Controls, for Travel Home Office Phone PC",
+      "link": "https://aax-us-east-retail-direct.amazon.com/x/c/JMK8xOzP-bVO_9YcOOZlDv4AAAGidxgUSgEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICAfZxgX/clv1c_ek-wxYf3FbbaDfHXD6eXCgs_JPFBnjqN3A3--Z8FJ8tMeMlvX16SNtGW4d5u0LxU3elIIpBsSYuO3nnclBchhvBgd3PvjNMRWepiB82SzNSwPdCvdLW6I8yZ4vtSkppUHnzEOwye8R93QXjTs0IBffDarMysVnSYgwQzzT2zhFZ_G_zsPN2cLC0io5khvAmJ-_Ch-VlH77doFIK8slxmU0KfCGcbIEworHesjlIp7zI9m9v8Zcm1ftD6usRl_-liayng3h-KG7-F6Mt0I4twhEZxJYCPLhG-n0wleKBdr7yLKeKWxYyZcW5yXRYYz1GAD76YKE5SLXNdTujjZedqYODIPTX_P2MUY9IEqFMEJnqZ3esofRuvuQiozL8GAft3rIcl0I3Rr9d7vTbL1t85MnZPZ0YdlWekV132CpdHv76_qZR2xAVhS1ur_jEGKU6xks5GSHwgr79krdZtj75QMc9Q1212L5LTLulwdWjKsndZVatvKC8QTxTE2xAz1-X88gsf0AKhnmnBQGC3hHntp1jodtC_HRH748QoPyaR7crRk0o9-hr7AE85rpAlza71LkfKbm_mE4gt03HY14AEvqN4busb9BJZoUAC7jh0-P7-3Y6O6tDUNVMum9k3tN2QbzNzgNThAJWTozRqrSSNMeSjh6Y-UrXP3irWBofBXJYU2daOZu0L7BM4JE9fFrdR5HI5aMCXx5jHAs7tSlRYkLDf30xjedge0cadFR_iOwF_mwOH4CNwBauj-1Xlb6Eh-cIuPtENQJOI3PdRsup0ADT1FmzP-I9moSAE1R3hcxo_M0GCPG2eUFOycTB_K-zRgmr6TTJICKyTdPKVQ2pQAKaX3MKWGLQtH4utwtQ-iF0VBf14HmLyoHFlKwa5NECxmLGeCB5a-BdLQOkY93DMpE-yFiebCngMqrlcYnqD33Ot-UBsF2MI3DnTOZ1agyGLThj6TNMIhLQlqXVzIkgIOSPbwo7KxASh6qLjGV5Vb9dM5jtEflK4zBPRNtCSMy2dtvVkerR5w_7NWxxqKLG9KMcgUx1yjbvQbKQh71ydpbwcYqpDMEgpGGz81CESCnwx4_nRO_j5viPg0z1kuZLFJvmjKjHCD6IAf-WmTHjQ4-d2Z3iG9auA9qRV2XC9BHE0r0vheq0F-1G5SYuXT8WS4Okip3u7FjqLgEuSMqHn42-W8KyS1icLMb5iVdTs_FN7kYuS6cnZzRWPf3weAKyAEQb6CtGI_e68VgMRCPe6jP7rVz0wHWiGdNgOyFwtzzFuV_t_T3qD5_WCuzgeQeWh15k1NW9yL4xLFBFnz5vYBwZ4ECisJLcTmSYxWRaoVx2hTn_Y6tD44v-EbF5HBiXB7KWZZ4hUmoXaBj5h63o9YuziBoWKjznMv3rD3xUfjY_s4C8jgeeBQZh3shtd5bP_Va17ouXTfJwvZC9TSuqbbMrisJxFURqvC9o5hasf-UAyBDRdASLnRoCTNZSWRdQxXM75B8Z1x8yQqD7ucJBblEadV8f-JKZcypdDGbnITSSkBfa6lMRyD3eu3bzuyQEqO_nSB0cp9_He1BmRuJnqRro-BIeP5ucCUxd3kkSRQzpYKVaAwS2o6afmqG900g1Xl_feVYF-kH8/https://www.amazon.com/dp/B0CFV9XR2Q/?_encoding=UTF8&pd_rd_i=B0CFV9XR2Q&pd_rd_i=B0CFV9XR2Q&ref_=sbx_be_s_sparkle_ssd_cta&pd_rd_w=7CpA6&content-id=amzn1.sym.fa4d7e30-5733-44d5-9cba-72415812908c&pf_rd_p=fa4d7e30-5733-44d5-9cba-72415812908c&pf_rd_r=HTA0YF5KTS53ETF9F35Q&pd_rd_wg=Fxvsg&pd_rd_r=ec6d950a-3224-4cb5-8ce6-72ce802920aa",
+      "link_clean": "https://www.amazon.com/dp/B0CFV9XR2Q/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B0CFV9XR2Q&device=desktop&engine=amazon_product",
+      "thumbnail": "https://m.media-amazon.com/images/I/41HikImm1zL._AC_SR100,100_QL65_.jpg",
+      "video": {
+        "link": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/7e13a12a-be2b-4483-b46f-a3b918e90f82.mp4/productVideoOptimized.mp4",
+        "thumbnail": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/7e13a12a-be2b-4483-b46f-a3b918e90f82.mp4/r/THUMBNAIL_360P_FRAME_3_CAPTURE_2.JPG"
+      },
+      "rating": 4.6,
+      "reviews": 12717,
+      "price": "$17.99",
+      "extracted_price": 17.99,
+      "old_price": "$19.99",
+      "extracted_old_price": 19.99
+    },
+    {
+      "position": 3,
+      "asin": "B00F54Y6GU",
+      "title": "August EP650 Bluetooth Wireless Over-Ear Headphones with aptX Low Latency, NFC, Multipoint Pairing, Wired Option, Built-in Microphone - Black",
+      "link": "https://aax-us-east-retail-direct.amazon.com/x/c/JKTHJyaiysCnEiiporu_JbMAAAGidxgUSgEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC1D_2z/clv1c_ek-wxXfWFcTaTLXhZCdZA3JMeDa7stHIYJRUdon6lio53ga9n9bNh0Eg5K21BY8_I_hywh6ifNQFjY5AGrKwkjSDfDvPXnZYWHBWcRQ2nIwuDZhVLQY_Ta_49rUcdpmrhqQfsWdOnLlVzRYVDkd3e9TT5K0c1xGLE0P16w26bEebF2eqBMHojVo4EI_-dhygHdGf700zR9eo5kV_NOELwDuaE0qqTG6boGuGA58bazX6wTU-MrTkO29voL6zedu7QbYSes03o-afhnjg-hQVnNAVb08NSDwWsBJM6IRIkvi8fscRj5rBhnWPZqp03bGS5ZHLiZucNl9sh-JgpnG0oV0rfdOIdLzS7BgVezIi652o8syYz7W0NYf6JmLoP6GWnhy2gBOyLNUkt_rq5G7rk8Bllynqb2SPZCgKV7aEv7dIzuogjhCUsDuzMN1Adyts0svSZabYaqLgnUW9DgNujUMjiGB37RDJXcJD8iFMfzhqB57j_wUAtXQrIcBCHAXN3E86d_Q11LHv1Yz6O82wCcMaO2bcB9kmKMfIuAef0NJ2mlvJl25gbTsS_FkEFx4fxYnlxq5T8UZqM2y-ss70Uum0dfQbCJGiTps5KuOHBqVb06CUCRMATrmjprQAu87iUVhUdR0ZTs1hCvOwcGQZiuVzILil0KcRGdfQdsgJbODZTGHQvG9B_Ehif5d6zA1nxy45d2a-yuSWoZXUCXkPnXYRnUmD2CxIrm04hcA4c0Ti0E9S7TPP2qG01Vg8JFn04WDydIRYlx7JN7gol23R4x_RXa-ES-GiHdVKm3jAmRmzyyDk0pG1jGL_4b1dtnNkXfU1mngS0LQIccs6I86kDoUo9sJJ31a_SEiwofb9lvdufD-_xv9heAA2XbDspUEQABsJH6WPtv3uC6LJJvcFvDIz8K8AMsv-epY5C6aoxlWhFdhGC0Sg839jRJwVWFpCkL-1x5m92d5xRLhp5hgj_2XBonLWxbor_ONolV5vWEmkpckwb1n75SEFBSp9rZTwdTWaBtbgrc3-0HbNpjZBXOIgnhP2hL4ISpCyBPYqv7baZU6MlCjC20BDrFtY761feR3W7namI30H-TkojbkOytKNFtZP4EfAKBaAm_uMfMRk4CN-mvgLjnBvXuCKiw68SfcLg2ZCsdyOTTMAbFdNNwtEzpelVohFyUbB63vzEvHDgJAgcEqUpsQjCZj2z3WmJslpSrJYrMxdA6zgDJsVzmsWprxlYW9IBHSxjhokHafK4okdbyRKQihFWUu3ei5o5jsiQs20_s-DTfhoHRXlP8dzPHvLgq43tnl23aqpW6PBi0cuVGRjmeITta8X01hU5f_R6qg4zZRQ5K3yo3L4zDk_S6YZNAVcW9zZBETdLkWlW_7_vBtld8LSzh62vaUaspuZbO0XLWUkDsvgl9FHt0G1htaN-u3UKYmzdIjs_ZSM7tCrPIvltn7Np7f6hySa_Q_XwEC1RPexExsRGhULy5woIqTw4AZgeeuzEQ3CMRaB-67yG3QAipOARn0J114_EaXBPN9lTMsGnVLBdNAhHktqtmNWa2vd7H5Zmh6nh8qlusS_rHKaUKGOmzLhF0JYKVJ1liXNtNbOHT004aKFjfIqPxVK7Kz2_A/https://www.amazon.com/dp/B00F54Y6GU/?_encoding=UTF8&pd_rd_i=B00F54Y6GU&pd_rd_i=B00F54Y6GU&ref_=sbx_be_s_sparkle_ssd_cta&pd_rd_w=7CpA6&content-id=amzn1.sym.fa4d7e30-5733-44d5-9cba-72415812908c&pf_rd_p=fa4d7e30-5733-44d5-9cba-72415812908c&pf_rd_r=HTA0YF5KTS53ETF9F35Q&pd_rd_wg=Fxvsg&pd_rd_r=ec6d950a-3224-4cb5-8ce6-72ce802920aa",
+      "link_clean": "https://www.amazon.com/dp/B00F54Y6GU/",
+      "serpapi_link": "https://serpapi.com/search.json?amazon_domain=amazon.com&asin=B00F54Y6GU&device=desktop&engine=amazon_product",
+      "thumbnail": "https://m.media-amazon.com/images/I/418-rNuYkkL._AC_SR100,100_QL65_.jpg",
+      "video": {
+        "link": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/d9b3abe8-25f4-4a71-8eac-bb18821fa7b1.mp4/productVideoOptimized.mp4",
+        "thumbnail": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/d9b3abe8-25f4-4a71-8eac-bb18821fa7b1.mp4/r/THUMBNAIL_360P_FRAME_3_CAPTURE_2.JPG"
+      },
+      "rating": 4.2,
+      "reviews": 18748,
+      "price": "$39.95",
+      "extracted_price": 39.95,
+      "old_price": "$74.95",
+      "extracted_old_price": 74.95
+    }
+  ],
+  "reviews_information": {
+    "summary": {
+      "text": "Customers appreciate these headphones for their great sound quality and noise cancelling. Durability is a concern, as some report they broke easily and didn't last long. Some find them super comfortable, while others say they hurt the top of their head, and some consider them worth the money, while others feel they are not worth the price. Some note the fit is great, though one mentions the hinge is catastrophically weak. Connectivity works well for some, while others experience constant Bluetooth issues or units that completely stopped working.",
+      "insights": [
+        {
+          "title": "Sound quality",
+          "sentiment": "positive",
+          "mentions": {
+            "total": 2700,
+            "positive": 2002,
+            "negative": 780
+          },
+          "summary": "Customers find these headphones deliver great sound quality.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "Great sound but cheap material. It breaks from normal wear and tear. I have had it for almost a year now, and it has not left my desk....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2LT0X1X5RD53Z"
+            },
+            {
+              "position": 2,
+              "snippet": "The headphones are great headphones when they actually work. But I am very careful with them and they still somehow broke TWICE in only one year....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R213DADKNHOMCK"
+            },
+            {
+              "position": 3,
+              "snippet": "Very disappointed. First the left side earpiece broke. I later found this to be a very common complaint indicating poor build quality....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2K4WL1K23KZZI"
+            },
+            {
+              "position": 4,
+              "snippet": "...The sound quality and noise-canceling are great, but any slight touch or bump changes the volume or turns off the music or cuts off a call....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1NLVDEZ35NVNF"
+            }
+          ]
+        },
+        {
+          "title": "Noise cancellation",
+          "sentiment": "positive",
+          "mentions": {
+            "total": 1200,
+            "positive": 943,
+            "negative": 349
+          },
+          "summary": "Customers find the noise canceling on these headphones is great.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "...The noise cancellation and sound quality are superior to similar Bose headphones in my opinion. I love the upgraded headband as well....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2ZB3BX0O3J6KM"
+            },
+            {
+              "position": 2,
+              "snippet": "Good sound quality and noise cancelling but very fragile. The right side already doesn't work after one year of use.",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2SRANFDILDWHR"
+            },
+            {
+              "position": 3,
+              "snippet": "Good sound but horrible microphone. It is not noise cancelling and everybody on a call can hear anything that happens around me....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R3VJ6U26FVIHE3"
+            },
+            {
+              "position": 4,
+              "snippet": "Great sound and noise canceling. Very crisp audio. However, the band hurts my head after wearing it for a while....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/RB42VG7398PX7"
+            }
+          ]
+        },
+        {
+          "title": "Comfort",
+          "sentiment": "mixed",
+          "mentions": {
+            "total": 980,
+            "positive": 608,
+            "negative": 372
+          },
+          "summary": "Customers find these headphones super comfortable, while others report they hurt the top of their head.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "These are promoted as being comfortable, but after only 30 minutes, the top of my head hurt....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1RE7TZKAIHRK1"
+            },
+            {
+              "position": 2,
+              "snippet": "...I can't wear these for more than 1 hour before I get uncomfortable. Don't have a big head either - hat size is 7 3/8 for reference....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R3UO2WQ0RKV2ID"
+            },
+            {
+              "position": 3,
+              "snippet": "Very comfortable and great sound quality. Noise cancelling is the best I've ever tried. Doesn't completely cancel out noise but muffles it a lot....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R12048WEWQ5ZUB"
+            },
+            {
+              "position": 4,
+              "snippet": "Very good sound and comfort. This is a life saver for air travel with screaming kids that parents don't control !",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1BUKF4T1P3G5P"
+            }
+          ]
+        },
+        {
+          "title": "Value for money",
+          "sentiment": "mixed",
+          "mentions": {
+            "total": 844,
+            "positive": 356,
+            "negative": 488
+          },
+          "summary": "Customers have mixed views on the headphones' value, with some finding them worth the money while others feel they are not worth the price.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "Had this expensive headphones just over a year. The hinge broke. Did not drop or mishandle. Seems like a common problem with these headphones....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R32OUXBKOWUUBX"
+            },
+            {
+              "position": 2,
+              "snippet": "This was a gift to myself and it was worth every penny. They feel weightless and truly block out all background noise....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R3KD1U405EBL62"
+            },
+            {
+              "position": 3,
+              "snippet": "...These are not worth the price for the quality. The noise cancelling is not much better than a pair of 45 dollar headphones....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1OQ5MI3KLLY3C"
+            },
+            {
+              "position": 4,
+              "snippet": "Overall, it’s worth the money. Just a tiny bit disappointment: the case has some dust on the side.",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/RPVP2TKOXJ0SA"
+            }
+          ]
+        },
+        {
+          "title": "Connectivity",
+          "sentiment": "mixed",
+          "mentions": {
+            "total": 671,
+            "positive": 304,
+            "negative": 367
+          },
+          "summary": "Customers find the headphones' connectivity mixed: some report they work great, while others say they completely stopped working.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "...I owned them but then today I woke up to the left earmuff cracked and unusable....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1KTPDJ139O0E9"
+            },
+            {
+              "position": 2,
+              "snippet": "Worked great until the manufacturing defect caused the hinge to break. Known issue with all modern Sony headphones....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1DISHK3JCTS3G"
+            },
+            {
+              "position": 3,
+              "snippet": "Stopped working just after return window closed with minimal use",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1CCJMJL5H26AC"
+            },
+            {
+              "position": 4,
+              "snippet": "...Works great and works like a charm by either taking the headphones off or covering the touch control panel....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R36XGSDG52PX3E"
+            }
+          ]
+        },
+        {
+          "title": "Hinge durability",
+          "sentiment": "mixed",
+          "mentions": {
+            "total": 518,
+            "positive": 165,
+            "negative": 353
+          },
+          "summary": "Customers find these headphones have a good fit, while others report the hinge where the ear cup connects is catastrophically weak.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "Do your research, don't buy!! The xm5s have a hinge defect and they WILL fail in 12 months or sooner....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2E1SRBL1UY2R0"
+            },
+            {
+              "position": 2,
+              "snippet": "...that matters if the headset can't stay on your head because of a fragile hinge....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2NKZMP3K1AZ7F"
+            },
+            {
+              "position": 3,
+              "snippet": "...Balanced sound, easy controls, best noise cancelation and comfortable fit. We are using them with Apple devices with no issues....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R3LSIV2H2BM9DN"
+            },
+            {
+              "position": 4,
+              "snippet": "super loose, not worth the money. better off getting the xm4 or the xm6. noise cancellation isn’t any better than the xm4",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R37V3R5DZ87PG4"
+            }
+          ]
+        },
+        {
+          "title": "Wireless connectivity",
+          "sentiment": "mixed",
+          "mentions": {
+            "total": 450,
+            "positive": 196,
+            "negative": 254
+          },
+          "summary": "Customers have mixed experiences with the headphones' wireless connectivity, as some find it great, while others report constant Bluetooth issues.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "Second pair of new Sony headphones that will not connect to my Samsung tv. Seems to be a Bluetooth compatability issue. Returning to buy Bose instead",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/RRZ35NLPZMEF"
+            },
+            {
+              "position": 2,
+              "snippet": "...3 stars because the connectivity, comfort and ANC is truly top tier. However, the #1 thing a premium headset should do is sound premium....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R153PC66XORT30"
+            },
+            {
+              "position": 3,
+              "snippet": "Microphones do not pair with your laptop. If you’re thinking about buying these to use as a work from home headset, don’t waste your money like I did.",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R15VPE68IL1DXO"
+            },
+            {
+              "position": 4,
+              "snippet": "...Great sound quality, solid materials, great connectivity and range, but I have to return them....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2GF2TIYCXBFH3"
+            }
+          ]
+        },
+        {
+          "title": "Durability",
+          "sentiment": "negative",
+          "mentions": {
+            "total": 740,
+            "positive": 167,
+            "negative": 573
+          },
+          "summary": "Customers report these headphones broke easily, particularly at the hinge, and didn't last very long.",
+          "examples": [
+            {
+              "position": 1,
+              "snippet": "Garbage, hinge broke from me picking it up less than 8 months after I bought it and warranty won't replace it.",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1ECNOXOPK98RC"
+            },
+            {
+              "position": 2,
+              "snippet": "...Really disappointed because if they're that fragile then it doesn't matter how they sound or if they're comfortable....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R2L7N3RR7AYYMT"
+            },
+            {
+              "position": 3,
+              "snippet": "...These headphones are NOT durable in the slightest!...",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R3I5FSKHC1A38J"
+            },
+            {
+              "position": 4,
+              "snippet": "...They’re reliable and durable, and have been working great for more than a year. The long battery life is another great feature....",
+              "link": "https://www.amazon.com/portal/customer-reviews/srp/-/R1AZ9I8JZ1GBST"
+            }
+          ]
+        }
+      ],
+      "customer_reviews": {
+        "5 star": 69,
+        "4 star": 10,
+        "3 star": 6,
+        "2 star": 4,
+        "1 star": 11
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 package com.pricewatchdog.backend.pricecheck;
 
+import com.pricewatchdog.backend.exception.SerpApiUnavailableException;
 import com.pricewatchdog.backend.model.Product;
 import com.pricewatchdog.backend.repository.ProductRepository;
 import lombok.RequiredArgsConstructor;
@@ -69,6 +70,9 @@ public class PriceCheckService {
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
                 log.warn("Price check interrupted, stopping early");
+                break;
+            } catch (SerpApiUnavailableException e) {
+                log.error("Stopping price check: {}", e.getMessage());
                 break;
             } catch (Exception e) {
                 // logs the broken product and move on
