@@ -1,0 +1,318 @@
+{
+  "search_metadata": {
+    "id": "6b208ad935db2b301a1f2fbb",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/DUW5gEuNS62ciyBIFeMH0V9vwEyr9G0tfQ79ViWD_P8/6b208ad935db2b301a1f2fbb.json",
+    "markdown_endpoint": "https://serpapi.com/searches/DUW5gEuNS62ciyBIFeMH0V9vwEyr9G0tfQ79ViWD_P8/6b208ad935db2b301a1f2fbb.md",
+    "created_at": "2026-12-15 00:33:29 UTC",
+    "processed_at": "2026-12-15 00:33:29 UTC",
+    "target_product_url": "https://www.target.com/p/A-1012731399",
+    "raw_html_file": "https://serpapi.com/searches/DUW5gEuNS62ciyBIFeMH0V9vwEyr9G0tfQ79ViWD_P8/6b208ad935db2b301a1f2fbb.html",
+    "prettify_html_file": "https://serpapi.com/searches/DUW5gEuNS62ciyBIFeMH0V9vwEyr9G0tfQ79ViWD_P8/6b208ad935db2b301a1f2fbb.prettify",
+    "total_time_taken": 2.8
+  },
+  "search_parameters": {
+    "engine": "target_product",
+    "tcin": "1012731399",
+    "store_id": "1771"
+  },
+  "search_information": {
+    "store_id": "1771",
+    "store_name": "Cedar Rapids South"
+  },
+  "product_results": {
+    "tcin": "1012731399",
+    "parent_tcin": "1012863105",
+    "title": "Beats 360 Over-Ear Headphones – Black with Black Performance Knit Cushions",
+    "link": "https://www.target.com/p/beats-360-over-ear-headphones-8211-black-with-black-performance-knit-cushions/-/A-1012731399",
+    "brand": "Beats",
+    "brand_link": "https://www.target.com/b/beats/-/N-s64q0",
+    "thumbnail": "https://target.scene7.com/is/image/Target/GUEST_4daeefad-d13a-48e7-85c5-0d67c91495a5",
+    "images": [
+      "https://target.scene7.com/is/image/Target/GUEST_4daeefad-d13a-48e7-85c5-0d67c91495a5",
+      "https://target.scene7.com/is/image/Target/GUEST_bcb4b192-e07c-4eca-a1ab-4d56756c6bcc",
+      "https://target.scene7.com/is/image/Target/GUEST_8dd7c870-2d7c-4799-badb-e55cee21a52c",
+      "https://target.scene7.com/is/image/Target/GUEST_a23d9e53-8e90-458b-8090-da2e6da026d3",
+      "https://target.scene7.com/is/image/Target/GUEST_7e5c301d-4ba8-48ab-9c0d-046e7393a6c0",
+      "https://target.scene7.com/is/image/Target/GUEST_289c61b1-5a7c-492b-9956-4b6ca81bd32f",
+      "https://target.scene7.com/is/image/Target/GUEST_65aef19d-e3f9-4024-8dc8-eaef07bfb832",
+      "https://target.scene7.com/is/image/Target/GUEST_b0d5a379-c5ae-47ac-ac8c-5e2d66e6041d",
+      "https://target.scene7.com/is/image/Target/GUEST_075341e2-f44e-4e39-80b7-dffa75074e11",
+      "https://target.scene7.com/is/image/Target/GUEST_a2b13737-c563-4c51-a9ef-9b3877f6de7c"
+    ],
+    "videos": [
+      {
+        "title": "Beats 360",
+        "link": "https://target.scene7.com/is/content/Target/GUEST_19b4547d-9538-421b-92a3-0c2befcfcef3",
+        "thumbnail": "https://target.scene7.com/is/image/Target/GUEST_19b4547d-9538-421b-92a3-0c2befcfcef3",
+        "duration": 33
+      }
+    ],
+    "rating": 4.0,
+    "reviews": 106,
+    "badges": [
+      "New at Target"
+    ],
+    "bought_last_month": "10k+ bought in last month",
+    "price": "$249.99",
+    "extracted_price": 249.99,
+    "old_price": "$349.99",
+    "extracted_old_price": 349.99,
+    "tag": "Sale",
+    "highlights": [
+      "Beats 360 over-ear noise-cancelling headphones are built for active lifestyles and all-day comfort.",
+      "Our first-ever sweat and water resistant over-ear headphone, with an IPX4 rating to ensure it’s built to go everywhere you do.",
+      "Active Noise Cancellation (ANC) blocks out unwanted noise to help you focus, after adapting to your environment and unique fit — with up to 1.75x more noise cancellation than Beats Studio Pro.",
+      "Beats 360 has interchangeable cushion options for both earcups and headband, so you can have a fresh set ready post-workout or a new color just to switch up your look.",
+      "The bespoke, high-fidelity acoustic platform delivers powerful bass and pinpoint precision across thetonal range with ultra-low distortion for the ultimate listening experience. Personalized Spatial Audio with dynamic head tracking delivers immersive surround sound.",
+      "Ear cushions are built from acoustically engineered memory foam and shaped to fit comfortably over your ears, forming an optimal seal for incredible sound.",
+      "Exceptional call quality powered by an advanced AI-trained algorithm and beam-forming mic system that filters out background noise.",
+      "All-day battery life for extended playback even with ANC on.",
+      "Compatible with both Apple and Android™ for one-touch pairing and more. Easy-to-use controls are positioned on the back of each earcup, including a volume rocker, a multi-function button to control music and calls, a power button and a listening mode button.",
+      "Fold-flat design for extra comfort and convenience. Woven ripstop fabric case included.",
+      "What's in the box: Beats 360 true wireless over-ear headphones with color matched Performance Knit cushions & headband, woven ripstop fabric carrying case, warranty card, Quick Start Guide. Additional Beats 360 Cushion Kits, USB-C charging cable and power adapter sold separately."
+    ],
+    "specifications": [
+      {
+        "name": "Weight",
+        "value": ".65 Pounds"
+      },
+      {
+        "name": "Product Model",
+        "value": "Beats 360"
+      },
+      {
+        "name": "Water Resistance",
+        "value": "Sweat-Resistant"
+      },
+      {
+        "name": "Ear Cushion Material",
+        "value": "Foam"
+      },
+      {
+        "name": "Electronics Condition",
+        "value": "New"
+      },
+      {
+        "name": "Electronics Features",
+        "value": "Siri Built-in, Volume Control, Built-In Microphone, Hands-Free"
+      },
+      {
+        "name": "Connection Type",
+        "value": "USB-C"
+      },
+      {
+        "name": "Wireless Technology",
+        "value": "Bluetooth 5.3"
+      },
+      {
+        "name": "Package Quantity",
+        "value": "1"
+      },
+      {
+        "name": "Voice assistant built-in",
+        "value": "Siri Built-in"
+      },
+      {
+        "name": "Model name",
+        "value": "Beats 360"
+      },
+      {
+        "name": "Noise Canceling",
+        "value": "Noise Canceling"
+      },
+      {
+        "name": "Microphone",
+        "value": "Built-In Microphone"
+      },
+      {
+        "name": "Maximum Battery Charge Life",
+        "value": "32 Hours"
+      },
+      {
+        "name": "Wireless Type",
+        "value": "True Wireless"
+      },
+      {
+        "name": "Battery",
+        "value": "2 Non-Universal Lithium Ion, Required, Installed"
+      },
+      {
+        "name": "Warranty",
+        "value": "1 Year Limited Warranty. To obtain a copy of the manufacturer's or supplier's warranty for this item prior to purchasing the item, please call Target Guest Services at 1-800-591-3869"
+      }
+    ],
+    "description": "High-Fidelity Over-Ear Noise-Cancelling Headphones, Sweat & Water Resistance and Incredible Comfort for Fitness, Travel and All-Day Listening",
+    "upc": "195951201382",
+    "dpci": "008-07-9901",
+    "origin": "Imported",
+    "return_policy": "This item must be returned within 14 days of the date it was purchased in store, delivered to the guest, delivered by a Shipt shopper, or picked up by the guest.",
+    "categories": [
+      {
+        "name": "Electronics & Tech",
+        "link": "https://www.target.com/c/electronics/-/N-5xtg6"
+      },
+      {
+        "name": "Headphones",
+        "link": "https://www.target.com/c/headphones-electronics-tech/-/N-5xteg"
+      },
+      {
+        "name": "Over-Ear Headphones",
+        "link": "https://www.target.com/c/over-ear-headphones-electronics-tech/-/N-ddjii"
+      },
+      {
+        "name": "Wireless Over-Ear Headphones",
+        "link": "https://www.target.com/c/wireless-over-ear-headphones-electronics-tech/-/N-paw82"
+      }
+    ],
+    "variants": [
+      {
+        "title": "Color",
+        "items": [
+          {
+            "name": "Black",
+            "thumbnail": "https://target.scene7.com/is/image/Target/GUEST_4daeefad-d13a-48e7-85c5-0d67c91495a5?cropN=0.73333323,0.5481482,0.06481476,0.06481476",
+            "selected": true
+          },
+          {
+            "name": "Cloud",
+            "thumbnail": "https://target.scene7.com/is/image/Target/GUEST_c4868ad5-d3d4-42d9-b9ce-ae648549e731?cropN=0.7407407,0.5629631,0.051851884,0.051851884"
+          },
+          {
+            "name": "Pink",
+            "thumbnail": "https://target.scene7.com/is/image/Target/GUEST_55e12b39-b842-4fa1-a6ca-5a6687d96188?cropN=0.64074075,0.50740737,0.042592622,0.042592622"
+          }
+        ]
+      }
+    ],
+    "variant_combinations": [
+      {
+        "tcin": "1012731399",
+        "dimensions": {
+          "color": "Black"
+        },
+        "link": "https://www.target.com/p/beats-360-over-ear-headphones-8211-black-with-black-performance-knit-cushions/-/A-1012731399",
+        "serpapi_link": "https://serpapi.com/search.json?engine=target_product&store_id=1771&tcin=1012731399",
+        "price": "$249.99",
+        "extracted_price": 249.99,
+        "selected": true
+      },
+      {
+        "tcin": "1012731400",
+        "dimensions": {
+          "color": "Cloud"
+        },
+        "link": "https://www.target.com/p/beats-360-over-ear-headphones-8211-cloud-with-cloud-performance-knit-cushions/-/A-1012731400",
+        "serpapi_link": "https://serpapi.com/search.json?engine=target_product&store_id=1771&tcin=1012731400",
+        "price": "$249.99",
+        "extracted_price": 249.99
+      },
+      {
+        "tcin": "1012731401",
+        "dimensions": {
+          "color": "Pink"
+        },
+        "link": "https://www.target.com/p/beats-360-over-ear-headphones-8211-pink-with-pink-performance-knit-cushions/-/A-1012731401",
+        "serpapi_link": "https://serpapi.com/search.json?engine=target_product&store_id=1771&tcin=1012731401",
+        "price": "$249.99",
+        "extracted_price": 249.99
+      }
+    ],
+    "fulfillment": {
+      "shipping": "IN_STOCK",
+      "shipping_date": "2026-12-17",
+      "free_shipping": true,
+      "pickup": "IN_STOCK",
+      "pickup_date": "2026-12-14",
+      "same_day_delivery": "IN_STOCK",
+      "in_store": "IN_STOCK",
+      "aisle": "D19",
+      "store_quantity": 4
+    }
+  },
+  "reviews_results": {
+    "ratings": [
+      {
+        "stars": 1,
+        "count": 18
+      },
+      {
+        "stars": 2,
+        "count": 3
+      },
+      {
+        "stars": 3,
+        "count": 9
+      },
+      {
+        "stars": 4,
+        "count": 7
+      },
+      {
+        "stars": 5,
+        "count": 69
+      }
+    ],
+    "reviews": {
+      "rating": 4.0,
+      "count": 62,
+      "recommended_percentage": 60,
+      "customer_reviews": [
+        {
+          "title": "Super lightweight, comfortable, and clean audio.",
+          "text": "[This review was collected as part of a promotion.] These headphones are absolutely amazing! My husband loves taking them on his walks. The audio is crystal clear. They are so lightweight! They are comfortable, too! These headphones stay on better than any other headphones. They are great for walks, jogging, and day to day use! We are so impressed with the audio quality of how the bass is and the build up of the audio. It’s a phenomenal value with how much overall use you can get out of them.",
+          "rating": 5,
+          "review_submission_time": "2026-12-09T05:11:34.000Z",
+          "user_nickname": "LilyC"
+        },
+        {
+          "title": "Great headphones",
+          "text": "[This review was collected as part of a promotion.] I love these headphones! The sound quality is great and the noise cancelling is amazing. The padding is super comfortable and they don’t get too hot when I’m working out. Good battery life too. They don’t fold down so they aren’t the most convenient to tote around but the sound quality is worth it. Not too heavy either.",
+          "rating": 5,
+          "review_submission_time": "2026-12-08T04:24:59.000Z",
+          "user_nickname": "RachelC"
+        },
+        {
+          "text": "I do not recommend these. Usually beats doesn’t miss when it comes to sound quality. There was an obvious difference between the beats 360 and my studio pro. The overall design and comfort is great. But price point for the quality isn’t worth it. Plus when I made the return the sales associate thought the charging cord was missing. Turns out these don’t even include a charging cord. It’s sold separately. There’s better options for a better price out there.",
+          "rating": 2,
+          "review_submission_time": "2026-12-07T05:09:54.798Z",
+          "user_nickname": "Brittany"
+        },
+        {
+          "title": "Amazin sound quality",
+          "text": "[This review was collected as part of a promotion.] The Beats are extremely easy to connect to your device, and comfortable sitting over your ears, I like wearing them around my neck with the headphones sticking out, that way I can hear my family, cause when I have them on over my ears, they’re very sound proof and I can only hear my music or what I’m listening to. The controls are super easy to learn and remember, which is a good feature. I absolutely adore the travel/carry case they come with, not only does it keep my Beats clean but makes it convenient for traveling. Overall, I’d recommend these to my family and friends, it’s an amazing product.",
+          "rating": 5,
+          "review_submission_time": "2026-12-07T04:07:58.000Z",
+          "user_nickname": "CrystalynC"
+        },
+        {
+          "title": "Lightweight and comfortable. Not best used for calls.",
+          "text": "[This review was collected as part of a promotion.] The headphones are very lightweight and comfortable. The over the ear design helps keep sound out when you have noise canceling engaged, but it does not block it out at the same level of my Bose QuietComfort. When my wife called me with the headphones on, she told me it was too quiet and she had a hard time hearing me while driving. The sound from the headphones was great. I used them to watch some TV on my phone will my daughter was sleeping and my wife was watching a Hallmark holiday special. It did a decent job of blocking out the TV while keeping the sound from my phone crisp with a good amount of bass during explosions. They are more comfortable than any other over the ear design I have had in the past and the cloth keeps them from sliding if you get a little sweaty.",
+          "rating": 4,
+          "review_submission_time": "2026-12-07T01:25:02.000Z",
+          "user_nickname": "ShawnB"
+        },
+        {
+          "title": "SO cute and functional.",
+          "text": "[This review was collected as part of a promotion.] I LOVE these headphones. To state the obvious, they’re adorable. The pink is so cute and stylish! The headphones are very comfortable to wear and fit great. They feel and look expensive, and the audio is wonderful. It’s very easy to set it up and I like the noise cancellation. You’ll still hear some things around you, but I love this feature for when I vacuum so I can comfortably clean the house while listening to videos. This uses a USB-C to charge, which is so convenient.",
+          "rating": 5,
+          "review_submission_time": "2026-12-06T22:22:28.000Z",
+          "user_nickname": "parisR"
+        },
+        {
+          "text": "Loved the color it was a gift. They loved them!",
+          "rating": 5,
+          "review_submission_time": "2026-12-06T15:09:31.009Z",
+          "user_nickname": "Erik"
+        },
+        {
+          "title": "Pink color",
+          "text": "The price is too high for the quality to be honest. More plastic feeling than anything else. The audio isn’t so terrible, it’s Okay, the bass is okay. I’ve had the Pro for such a long time and it’s just a slight difference. Cute color and easy to store is a plus but other than that I think they’re the same as the pro.",
+          "rating": 4,
+          "review_submission_time": "2026-12-03T18:09:50.793Z",
+          "user_nickname": "Lovely"
+        }
+      ]
+    }
+  }
+}

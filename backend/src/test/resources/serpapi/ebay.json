@@ -1,0 +1,2371 @@
+{
+  "search_metadata": {
+    "id": "6b208c65b77a0ad8f49c0b57",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/P2lm_KvoPJ8caK0Rs_sB-glyczEynwMLqIeHMBdMYzs/6b208c65b77a0ad8f49c0b57.json",
+    "markdown_endpoint": "https://serpapi.com/searches/P2lm_KvoPJ8caK0Rs_sB-glyczEynwMLqIeHMBdMYzs/6b208c65b77a0ad8f49c0b57.md",
+    "created_at": "2026-12-15 00:40:05 UTC",
+    "processed_at": "2026-12-15 00:40:05 UTC",
+    "ebay_product_url": "https://www.ebay.com/itm/820336004169",
+    "raw_html_file": "https://serpapi.com/searches/P2lm_KvoPJ8caK0Rs_sB-glyczEynwMLqIeHMBdMYzs/6b208c65b77a0ad8f49c0b57.html",
+    "total_time_taken": 5.28
+  },
+  "search_parameters": {
+    "engine": "ebay_product",
+    "product_id": "820336004169",
+    "ebay_domain": "ebay.com"
+  },
+  "product_results": {
+    "product_id": "820336004169",
+    "product_link": "https://www.ebay.com/itm/820336004169",
+    "title": "New Breitling Top Time B31 Blue Dial Leather Strap Men&#039;s Watch AB3113A71C1X1",
+    "subtitle": "Brand New in Original Breitling Box with Papers",
+    "short_description": "Breitling B31. Blue Calfskin Leather Strap. Luminous Silver Tone Hands and Stick Hour Markers with Minute Markers Around the Outer Rim and the Date at 3 o'clock on a Blue Dial. Scratch Resistant Sapphire.",
+    "full_description_link": "https://itm.ebaydesc.com/itmdesc/820336004169?t=1795126836000&category=31387&seller=watchmaxx&excSoj=1&ver=2034666052&excTrk=1&lsite=0&ittenable=true&domain=ebay.com&descgauge=1&cspheader=1&oneClk=2&secureDesc=1&epbedesc=1",
+    "watch_count": 18,
+    "banner_status": "195 viewed today",
+    "buy": {
+      "options": [
+        "buy_it_now",
+        "best_offer"
+      ],
+      "buy_it_now": {
+        "price": {
+          "amount": 4085.0,
+          "currency": "USD"
+        },
+        "discount_price": {
+          "amount": 3585.0,
+          "currency": "USD"
+        },
+        "list_price": {
+          "amount": 5850.0,
+          "currency": "USD"
+        }
+      }
+    },
+    "coupon": {
+      "code": "SHOPGIFTS20",
+      "savings": {
+        "amount": 500.0,
+        "currency": "USD"
+      },
+      "snippet_groups": [
+        [
+          {
+            "text": "20% off with code SHOPGIFTS20"
+          },
+          {
+            "text": "Ends 20 Dec • Max $500.00"
+          },
+          {
+            "text": "See details",
+            "link": "https://www.ebay.com/e/daily-deals/26-rw50-december-gifting-sfc"
+          }
+        ],
+        [
+          {
+            "text": "Apply code during checkout"
+          }
+        ]
+      ]
+    },
+    "shipping": {
+      "from": "Brooklyn, United States",
+      "to": {
+        "country": {
+          "name": "United States",
+          "iso_code_alpha2": "US"
+        },
+        "zip_code": "29620"
+      },
+      "status": "available",
+      "options": [
+        {
+          "via": "Signed shipping to authenticator, then to you",
+          "free": true,
+          "dates": {
+            "type": "between",
+            "list": [
+              "Fri, Dec 18",
+              "Sat, Dec 26"
+            ]
+          }
+        }
+      ],
+      "ships_to": {
+        "snippets": [
+          {
+            "text": "APO/FPO, Alaska/Hawaii, American Samoa, Guam, Marshall Islands, Micronesia, Palau, Puerto Rico, United States, Virgin Islands (U.S.), Worldwide"
+          }
+        ]
+      },
+      "includes_countries": [
+        {
+          "name": "Afghanistan",
+          "iso_code_alpha2": "AF"
+        },
+        {
+          "name": "Albania",
+          "iso_code_alpha2": "AL"
+        },
+        {
+          "name": "Algeria",
+          "iso_code_alpha2": "DZ"
+        },
+        {
+          "name": "American Samoa",
+          "iso_code_alpha2": "AS"
+        },
+        {
+          "name": "Andorra",
+          "iso_code_alpha2": "AD"
+        },
+        {
+          "name": "Angola",
+          "iso_code_alpha2": "AO"
+        },
+        {
+          "name": "Anguilla",
+          "iso_code_alpha2": "AI"
+        },
+        {
+          "name": "Antigua and Barbuda",
+          "iso_code_alpha2": "AG"
+        },
+        {
+          "name": "Argentina",
+          "iso_code_alpha2": "AR"
+        },
+        {
+          "name": "Armenia",
+          "iso_code_alpha2": "AM"
+        },
+        {
+          "name": "Aruba",
+          "iso_code_alpha2": "AW"
+        },
+        {
+          "name": "Australia",
+          "iso_code_alpha2": "AU"
+        },
+        {
+          "name": "Austria",
+          "iso_code_alpha2": "AT"
+        },
+        {
+          "name": "Azerbaijan Republic",
+          "iso_code_alpha2": "AZ"
+        },
+        {
+          "name": "Bahamas",
+          "iso_code_alpha2": "BS"
+        },
+        {
+          "name": "Bahrain",
+          "iso_code_alpha2": "BH"
+        },
+        {
+          "name": "Bangladesh",
+          "iso_code_alpha2": "BD"
+        },
+        {
+          "name": "Belarus",
+          "iso_code_alpha2": "BY"
+        },
+        {
+          "name": "Belgium",
+          "iso_code_alpha2": "BE"
+        },
+        {
+          "name": "Belize",
+          "iso_code_alpha2": "BZ"
+        },
+        {
+          "name": "Benin",
+          "iso_code_alpha2": "BJ"
+        },
+        {
+          "name": "Bermuda",
+          "iso_code_alpha2": "BM"
+        },
+        {
+          "name": "Bhutan",
+          "iso_code_alpha2": "BT"
+        },
+        {
+          "name": "Bolivia",
+          "iso_code_alpha2": "BO"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "iso_code_alpha2": "BA"
+        },
+        {
+          "name": "Botswana",
+          "iso_code_alpha2": "BW"
+        },
+        {
+          "name": "Brazil",
+          "iso_code_alpha2": "BR"
+        },
+        {
+          "name": "British Virgin Islands",
+          "iso_code_alpha2": "VG"
+        },
+        {
+          "name": "Brunei Darussalam",
+          "iso_code_alpha2": "BN"
+        },
+        {
+          "name": "Bulgaria",
+          "iso_code_alpha2": "BG"
+        },
+        {
+          "name": "Burkina Faso",
+          "iso_code_alpha2": "BF"
+        },
+        {
+          "name": "Burundi",
+          "iso_code_alpha2": "BI"
+        },
+        {
+          "name": "Cambodia",
+          "iso_code_alpha2": "KH"
+        },
+        {
+          "name": "Cameroon",
+          "iso_code_alpha2": "CM"
+        },
+        {
+          "name": "Canada",
+          "iso_code_alpha2": "CA"
+        },
+        {
+          "name": "Cape Verde Islands",
+          "iso_code_alpha2": "CV"
+        },
+        {
+          "name": "Cayman Islands",
+          "iso_code_alpha2": "KY"
+        },
+        {
+          "name": "Central African Republic",
+          "iso_code_alpha2": "CF"
+        },
+        {
+          "name": "Chad",
+          "iso_code_alpha2": "TD"
+        },
+        {
+          "name": "Chile",
+          "iso_code_alpha2": "CL"
+        },
+        {
+          "name": "China",
+          "iso_code_alpha2": "CN"
+        },
+        {
+          "name": "Comoros",
+          "iso_code_alpha2": "KM"
+        },
+        {
+          "name": "Cook Islands",
+          "iso_code_alpha2": "CK"
+        },
+        {
+          "name": "Costa Rica",
+          "iso_code_alpha2": "CR"
+        },
+        {
+          "name": "Cyprus",
+          "iso_code_alpha2": "CY"
+        },
+        {
+          "name": "Czech Republic",
+          "iso_code_alpha2": "CZ"
+        },
+        {
+          "name": "Côte d'Ivoire (Ivory Coast)",
+          "iso_code_alpha2": "CI"
+        },
+        {
+          "name": "Democratic Republic of the Congo",
+          "iso_code_alpha2": "CD"
+        },
+        {
+          "name": "Denmark",
+          "iso_code_alpha2": "DK"
+        },
+        {
+          "name": "Djibouti",
+          "iso_code_alpha2": "DJ"
+        },
+        {
+          "name": "Dominica",
+          "iso_code_alpha2": "DM"
+        },
+        {
+          "name": "Dominican Republic",
+          "iso_code_alpha2": "DO"
+        },
+        {
+          "name": "Ecuador",
+          "iso_code_alpha2": "EC"
+        },
+        {
+          "name": "Egypt",
+          "iso_code_alpha2": "EG"
+        },
+        {
+          "name": "El Salvador",
+          "iso_code_alpha2": "SV"
+        },
+        {
+          "name": "Equatorial Guinea",
+          "iso_code_alpha2": "GQ"
+        },
+        {
+          "name": "Eritrea",
+          "iso_code_alpha2": "ER"
+        },
+        {
+          "name": "Estonia",
+          "iso_code_alpha2": "EE"
+        },
+        {
+          "name": "Ethiopia",
+          "iso_code_alpha2": "ET"
+        },
+        {
+          "name": "Falkland Islands (Islas Malvinas)",
+          "iso_code_alpha2": "FK"
+        },
+        {
+          "name": "Fiji",
+          "iso_code_alpha2": "FJ"
+        },
+        {
+          "name": "Finland",
+          "iso_code_alpha2": "FI"
+        },
+        {
+          "name": "France",
+          "iso_code_alpha2": "FR"
+        },
+        {
+          "name": "Gabon Republic",
+          "iso_code_alpha2": "GA"
+        },
+        {
+          "name": "Gambia",
+          "iso_code_alpha2": "GM"
+        },
+        {
+          "name": "Georgia",
+          "iso_code_alpha2": "GE"
+        },
+        {
+          "name": "Germany",
+          "iso_code_alpha2": "DE"
+        },
+        {
+          "name": "Ghana",
+          "iso_code_alpha2": "GH"
+        },
+        {
+          "name": "Gibraltar",
+          "iso_code_alpha2": "GI"
+        },
+        {
+          "name": "Greece",
+          "iso_code_alpha2": "GR"
+        },
+        {
+          "name": "Greenland",
+          "iso_code_alpha2": "GL"
+        },
+        {
+          "name": "Grenada",
+          "iso_code_alpha2": "GD"
+        },
+        {
+          "name": "Guam",
+          "iso_code_alpha2": "GU"
+        },
+        {
+          "name": "Guatemala",
+          "iso_code_alpha2": "GT"
+        },
+        {
+          "name": "Guernsey",
+          "iso_code_alpha2": "GG"
+        },
+        {
+          "name": "Guinea",
+          "iso_code_alpha2": "GN"
+        },
+        {
+          "name": "Guinea-Bissau",
+          "iso_code_alpha2": "GW"
+        },
+        {
+          "name": "Guyana",
+          "iso_code_alpha2": "GY"
+        },
+        {
+          "name": "Haiti",
+          "iso_code_alpha2": "HT"
+        },
+        {
+          "name": "Honduras",
+          "iso_code_alpha2": "HN"
+        },
+        {
+          "name": "Hong Kong",
+          "iso_code_alpha2": "HK"
+        },
+        {
+          "name": "Hungary",
+          "iso_code_alpha2": "HU"
+        },
+        {
+          "name": "Iceland",
+          "iso_code_alpha2": "IS"
+        },
+        {
+          "name": "India",
+          "iso_code_alpha2": "IN"
+        },
+        {
+          "name": "Indonesia",
+          "iso_code_alpha2": "ID"
+        },
+        {
+          "name": "Iraq",
+          "iso_code_alpha2": "IQ"
+        },
+        {
+          "name": "Ireland",
+          "iso_code_alpha2": "IE"
+        },
+        {
+          "name": "Israel",
+          "iso_code_alpha2": "IL"
+        },
+        {
+          "name": "Italy",
+          "iso_code_alpha2": "IT"
+        },
+        {
+          "name": "Jamaica",
+          "iso_code_alpha2": "JM"
+        },
+        {
+          "name": "Japan",
+          "iso_code_alpha2": "JP"
+        },
+        {
+          "name": "Jersey",
+          "iso_code_alpha2": "JE"
+        },
+        {
+          "name": "Jordan",
+          "iso_code_alpha2": "JO"
+        },
+        {
+          "name": "Kazakhstan",
+          "iso_code_alpha2": "KZ"
+        },
+        {
+          "name": "Kenya",
+          "iso_code_alpha2": "KE"
+        },
+        {
+          "name": "Kiribati",
+          "iso_code_alpha2": "KI"
+        },
+        {
+          "name": "Kuwait",
+          "iso_code_alpha2": "KW"
+        },
+        {
+          "name": "Kyrgyzstan",
+          "iso_code_alpha2": "KG"
+        },
+        {
+          "name": "Laos",
+          "iso_code_alpha2": "LA"
+        },
+        {
+          "name": "Latvia",
+          "iso_code_alpha2": "LV"
+        },
+        {
+          "name": "Lebanon",
+          "iso_code_alpha2": "LB"
+        },
+        {
+          "name": "Lesotho",
+          "iso_code_alpha2": "LS"
+        },
+        {
+          "name": "Liberia",
+          "iso_code_alpha2": "LR"
+        },
+        {
+          "name": "Liechtenstein",
+          "iso_code_alpha2": "LI"
+        },
+        {
+          "name": "Lithuania",
+          "iso_code_alpha2": "LT"
+        },
+        {
+          "name": "Luxembourg",
+          "iso_code_alpha2": "LU"
+        },
+        {
+          "name": "Macau",
+          "iso_code_alpha2": "MO"
+        },
+        {
+          "name": "Madagascar",
+          "iso_code_alpha2": "MG"
+        },
+        {
+          "name": "Malawi",
+          "iso_code_alpha2": "MW"
+        },
+        {
+          "name": "Malaysia",
+          "iso_code_alpha2": "MY"
+        },
+        {
+          "name": "Maldives",
+          "iso_code_alpha2": "MV"
+        },
+        {
+          "name": "Mali",
+          "iso_code_alpha2": "ML"
+        },
+        {
+          "name": "Malta",
+          "iso_code_alpha2": "MT"
+        },
+        {
+          "name": "Marshall Islands",
+          "iso_code_alpha2": "MH"
+        },
+        {
+          "name": "Mauritania",
+          "iso_code_alpha2": "MR"
+        },
+        {
+          "name": "Mauritius",
+          "iso_code_alpha2": "MU"
+        },
+        {
+          "name": "Mayotte",
+          "iso_code_alpha2": "YT"
+        },
+        {
+          "name": "Micronesia",
+          "iso_code_alpha2": "FM"
+        },
+        {
+          "name": "Moldova",
+          "iso_code_alpha2": "MD"
+        },
+        {
+          "name": "Monaco",
+          "iso_code_alpha2": "MC"
+        },
+        {
+          "name": "Mongolia",
+          "iso_code_alpha2": "MN"
+        },
+        {
+          "name": "Montenegro",
+          "iso_code_alpha2": "ME"
+        },
+        {
+          "name": "Montserrat",
+          "iso_code_alpha2": "MS"
+        },
+        {
+          "name": "Morocco",
+          "iso_code_alpha2": "MA"
+        },
+        {
+          "name": "Mozambique",
+          "iso_code_alpha2": "MZ"
+        },
+        {
+          "name": "Namibia",
+          "iso_code_alpha2": "NA"
+        },
+        {
+          "name": "Nauru",
+          "iso_code_alpha2": "NR"
+        },
+        {
+          "name": "Nepal",
+          "iso_code_alpha2": "NP"
+        },
+        {
+          "name": "Netherlands",
+          "iso_code_alpha2": "NL"
+        },
+        {
+          "name": "Netherlands Antilles",
+          "iso_code_alpha2": "AN"
+        },
+        {
+          "name": "New Zealand",
+          "iso_code_alpha2": "NZ"
+        },
+        {
+          "name": "Nicaragua",
+          "iso_code_alpha2": "NI"
+        },
+        {
+          "name": "Niger",
+          "iso_code_alpha2": "NE"
+        },
+        {
+          "name": "Nigeria",
+          "iso_code_alpha2": "NG"
+        },
+        {
+          "name": "Niue",
+          "iso_code_alpha2": "NU"
+        },
+        {
+          "name": "North Macedonia",
+          "iso_code_alpha2": "MK"
+        },
+        {
+          "name": "Norway",
+          "iso_code_alpha2": "NO"
+        },
+        {
+          "name": "Oman",
+          "iso_code_alpha2": "OM"
+        },
+        {
+          "name": "Pakistan",
+          "iso_code_alpha2": "PK"
+        },
+        {
+          "name": "Palau",
+          "iso_code_alpha2": "PW"
+        },
+        {
+          "name": "Panama",
+          "iso_code_alpha2": "PA"
+        },
+        {
+          "name": "Papua New Guinea",
+          "iso_code_alpha2": "PG"
+        },
+        {
+          "name": "Paraguay",
+          "iso_code_alpha2": "PY"
+        },
+        {
+          "name": "Peru",
+          "iso_code_alpha2": "PE"
+        },
+        {
+          "name": "Philippines",
+          "iso_code_alpha2": "PH"
+        },
+        {
+          "name": "Poland",
+          "iso_code_alpha2": "PL"
+        },
+        {
+          "name": "Portugal",
+          "iso_code_alpha2": "PT"
+        },
+        {
+          "name": "Puerto Rico",
+          "iso_code_alpha2": "PR"
+        },
+        {
+          "name": "Qatar",
+          "iso_code_alpha2": "QA"
+        },
+        {
+          "name": "Republic of Croatia",
+          "iso_code_alpha2": "HR"
+        },
+        {
+          "name": "Republic of the Congo",
+          "iso_code_alpha2": "CG"
+        },
+        {
+          "name": "Romania",
+          "iso_code_alpha2": "RO"
+        },
+        {
+          "name": "Rwanda",
+          "iso_code_alpha2": "RW"
+        },
+        {
+          "name": "Saint Helena",
+          "iso_code_alpha2": "SH"
+        },
+        {
+          "name": "Saint Kitts-Nevis",
+          "iso_code_alpha2": "KN"
+        },
+        {
+          "name": "Saint Lucia",
+          "iso_code_alpha2": "LC"
+        },
+        {
+          "name": "Saint Pierre and Miquelon",
+          "iso_code_alpha2": "PM"
+        },
+        {
+          "name": "Saint Vincent and the Grenadines",
+          "iso_code_alpha2": "VC"
+        },
+        {
+          "name": "San Marino",
+          "iso_code_alpha2": "SM"
+        },
+        {
+          "name": "Saudi Arabia",
+          "iso_code_alpha2": "SA"
+        },
+        {
+          "name": "Senegal",
+          "iso_code_alpha2": "SN"
+        },
+        {
+          "name": "Serbia",
+          "iso_code_alpha2": "RS"
+        },
+        {
+          "name": "Seychelles",
+          "iso_code_alpha2": "SC"
+        },
+        {
+          "name": "Sierra Leone",
+          "iso_code_alpha2": "SL"
+        },
+        {
+          "name": "Singapore",
+          "iso_code_alpha2": "SG"
+        },
+        {
+          "name": "Slovakia",
+          "iso_code_alpha2": "SK"
+        },
+        {
+          "name": "Slovenia",
+          "iso_code_alpha2": "SI"
+        },
+        {
+          "name": "Solomon Islands",
+          "iso_code_alpha2": "SB"
+        },
+        {
+          "name": "Somalia",
+          "iso_code_alpha2": "SO"
+        },
+        {
+          "name": "South Africa",
+          "iso_code_alpha2": "ZA"
+        },
+        {
+          "name": "South Korea",
+          "iso_code_alpha2": "KR"
+        },
+        {
+          "name": "Spain",
+          "iso_code_alpha2": "ES"
+        },
+        {
+          "name": "Sri Lanka",
+          "iso_code_alpha2": "LK"
+        },
+        {
+          "name": "Suriname",
+          "iso_code_alpha2": "SR"
+        },
+        {
+          "name": "Swaziland",
+          "iso_code_alpha2": "SZ"
+        },
+        {
+          "name": "Sweden",
+          "iso_code_alpha2": "SE"
+        },
+        {
+          "name": "Switzerland",
+          "iso_code_alpha2": "CH"
+        },
+        {
+          "name": "Taiwan",
+          "iso_code_alpha2": "TW"
+        },
+        {
+          "name": "Tajikistan",
+          "iso_code_alpha2": "TJ"
+        },
+        {
+          "name": "Tanzania",
+          "iso_code_alpha2": "TZ"
+        },
+        {
+          "name": "Thailand",
+          "iso_code_alpha2": "TH"
+        },
+        {
+          "name": "Togo",
+          "iso_code_alpha2": "TG"
+        },
+        {
+          "name": "Tonga",
+          "iso_code_alpha2": "TO"
+        },
+        {
+          "name": "Trinidad and Tobago",
+          "iso_code_alpha2": "TT"
+        },
+        {
+          "name": "Tunisia",
+          "iso_code_alpha2": "TN"
+        },
+        {
+          "name": "Turkey",
+          "iso_code_alpha2": "TR"
+        },
+        {
+          "name": "Turkmenistan",
+          "iso_code_alpha2": "TM"
+        },
+        {
+          "name": "Turks and Caicos Islands",
+          "iso_code_alpha2": "TC"
+        },
+        {
+          "name": "Tuvalu",
+          "iso_code_alpha2": "TV"
+        },
+        {
+          "name": "Uganda",
+          "iso_code_alpha2": "UG"
+        },
+        {
+          "name": "United Arab Emirates",
+          "iso_code_alpha2": "AE"
+        },
+        {
+          "name": "United Kingdom",
+          "iso_code_alpha2": "GB"
+        },
+        {
+          "name": "United States",
+          "iso_code_alpha2": "US"
+        },
+        {
+          "name": "Uruguay",
+          "iso_code_alpha2": "UY"
+        },
+        {
+          "name": "Uzbekistan",
+          "iso_code_alpha2": "UZ"
+        },
+        {
+          "name": "Vanuatu",
+          "iso_code_alpha2": "VU"
+        },
+        {
+          "name": "Vatican City State",
+          "iso_code_alpha2": "VA"
+        },
+        {
+          "name": "Vietnam",
+          "iso_code_alpha2": "VN"
+        },
+        {
+          "name": "Virgin Islands (U.S.)",
+          "iso_code_alpha2": "VI"
+        },
+        {
+          "name": "Wallis and Futuna",
+          "iso_code_alpha2": "WF"
+        },
+        {
+          "name": "Western Sahara",
+          "iso_code_alpha2": "EH"
+        },
+        {
+          "name": "Western Samoa",
+          "iso_code_alpha2": "WS"
+        },
+        {
+          "name": "Yemen",
+          "iso_code_alpha2": "YE"
+        },
+        {
+          "name": "Zambia",
+          "iso_code_alpha2": "ZM"
+        },
+        {
+          "name": "Zimbabwe",
+          "iso_code_alpha2": "ZW"
+        }
+      ],
+      "excludes_countries": [
+        {
+          "name": "Barbados"
+        },
+        {
+          "name": "Colombia"
+        },
+        {
+          "name": "French Guiana"
+        },
+        {
+          "name": "French Polynesia"
+        },
+        {
+          "name": "Guadeloupe"
+        },
+        {
+          "name": "Libya"
+        },
+        {
+          "name": "Martinique"
+        },
+        {
+          "name": "Mexico"
+        },
+        {
+          "name": "New Caledonia"
+        },
+        {
+          "name": "Reunion"
+        },
+        {
+          "name": "Russian Federation"
+        },
+        {
+          "name": "Ukraine"
+        },
+        {
+          "name": "Venezuela"
+        }
+      ],
+      "handling_time": {
+        "snippets": [
+          {
+            "text": "Will usually ship within 1 business day of receiving cleared payment."
+          },
+          {
+            "text": "Learn more",
+            "link": "https://www.ebay.com/pages/help/buy/contextual/domestic-handling-time.html"
+          }
+        ]
+      },
+      "taxes": {
+        "snippets": [
+          {
+            "text": "Taxes may be applicable at checkout."
+          },
+          {
+            "text": "Learn more",
+            "link": "https://www.ebay.com/help/buying/paying-items/paying-tax-ebay-purchases.html?id=4771"
+          }
+        ]
+      }
+    },
+    "returns": [
+      [
+        {
+          "title": "Returns",
+          "snippets": [
+            {
+              "text": "Accepted within 30 days"
+            }
+          ]
+        },
+        {
+          "title": "Returns shipping",
+          "snippets": [
+            {
+              "text": "Seller pays return shipping"
+            }
+          ]
+        },
+        {
+          "title": "Refund",
+          "snippets": [
+            {
+              "text": "Money Back"
+            }
+          ]
+        },
+        {
+          "title": "Return policy",
+          "snippets": [
+            {
+              "text": "Refer to"
+            },
+            {
+              "text": "eBay Return policy",
+              "link": "https://www.ebay.com/help/policies/member-behavior-policies/condition-returned-items-policy?id=4763"
+            },
+            {
+              "text": "for more details."
+            }
+          ]
+        }
+      ]
+    ],
+    "payment_methods": {
+      "payments": [
+        {
+          "title": "Klarna Installment"
+        },
+        {
+          "title": "PayPal"
+        },
+        {
+          "title": "Venmo"
+        },
+        {
+          "title": "Google Pay"
+        },
+        {
+          "title": "Visa"
+        },
+        {
+          "title": "Master Card"
+        },
+        {
+          "title": "Discover"
+        },
+        {
+          "title": "Diners Club"
+        }
+      ],
+      "financing": [
+        {
+          "title": "Paypal Credit",
+          "snippet_groups": [
+            [
+              {
+                "text": "*No Interest if paid in full in 6 months on $149+."
+              },
+              {
+                "text": "Learn more",
+                "link": "https://www.paypal.com/credit-application/paypal-credit/da/us/landing?guid=YKDL34U2&assetId=99SAC&fromCape=true"
+              }
+            ],
+            [
+              {
+                "text": "Select PayPal Credit at checkout to have the option to pay over time."
+              },
+              {
+                "text": "Qualifying purchases could enjoy No Interest if paid in full in 6 months on purchases of $149 or more. Other offers may also be available."
+              },
+              {
+                "text": "Interest will be charged to your account from the purchase date if the balance is not paid in full within 6 months. Minimum monthly payments are required. Subject to credit approval."
+              },
+              {
+                "text": "The PayPal Credit account is issued by Synchrony Bank."
+              },
+              {
+                "text": "Learn More",
+                "link": "https://www.paypal.com/credit-application/paypal-credit/da/us/landing?guid=YKDL34U2&assetId=99SAC&fromCape=true"
+              }
+            ]
+          ]
+        },
+        {
+          "title": "Other"
+        }
+      ]
+    },
+    "media": [
+      {
+        "type": "image",
+        "image": [
+          {
+            "link": "https://i.ebayimg.com/images/g/BtIAAeSwO9BrIG6b/s-l140.jpg",
+            "size": {
+              "width": 140,
+              "height": 140
+            }
+          },
+          {
+            "link": "https://i.ebayimg.com/images/g/BtIAAeSwO9BrIG6b/s-l500.jpg",
+            "size": {
+              "width": 500,
+              "height": 500
+            }
+          },
+          {
+            "link": "https://i.ebayimg.com/images/g/BtIAAeSwO9BrIG6b/s-l1600.jpg",
+            "size": {
+              "width": 1600,
+              "height": 1600
+            }
+          },
+          {
+            "link": "https://i.ebayimg.com/images/g/BtIAAeSwO9BrIG6b/s-l960.jpg",
+            "size": {
+              "width": 960,
+              "height": 960
+            }
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": [
+          {
+            "link": "https://i.ebayimg.com/images/g/0MQAAeSwhMBrIG6b/s-l140.jpg",
+            "size": {
+              "width": 140,
+              "height": 140
+            }
+          },
+          {
+            "link": "https://i.ebayimg.com/images/g/0MQAAeSwhMBrIG6b/s-l500.jpg",
+            "size": {
+              "width": 500,
+              "height": 500
+            }
+          },
+          {
+            "link": "https://i.ebayimg.com/images/g/0MQAAeSwhMBrIG6b/s-l1600.jpg",
+            "size": {
+              "width": 1600,
+              "height": 1600
+            }
+          },
+          {
+            "link": "https://i.ebayimg.com/images/g/0MQAAeSwhMBrIG6b/s-l960.jpg",
+            "size": {
+              "width": 960,
+              "height": 960
+            }
+          }
+        ]
+      }
+    ],
+    "specifications": {
+      "groups": [
+        {
+          "type": "about_this_item",
+          "title": "Item specifics",
+          "sections": [
+            {
+              "type": "features",
+              "fields": [
+                {
+                  "type": "condition",
+                  "title": "Condition",
+                  "value": "New with box and papers: This item is brand new and has never been worn. It still has the original packaging."
+                },
+                {
+                  "type": "caseFinish",
+                  "title": "Case Finish",
+                  "value": "Polished"
+                },
+                {
+                  "type": "caseback",
+                  "title": "Caseback",
+                  "value": "Transparent"
+                },
+                {
+                  "type": "faceColor",
+                  "title": "Face Color",
+                  "value": "Blue"
+                },
+                {
+                  "type": "dialColor",
+                  "title": "Dial Color",
+                  "value": "Blue"
+                },
+                {
+                  "type": "style",
+                  "title": "Style",
+                  "value": "Luxury"
+                },
+                {
+                  "type": "caseThickness",
+                  "title": "Case Thickness",
+                  "value": "10.30 mm"
+                },
+                {
+                  "type": "closure",
+                  "title": "Closure",
+                  "value": "Tang"
+                },
+                {
+                  "type": "bezelType",
+                  "title": "Bezel Type",
+                  "value": "Fixed"
+                },
+                {
+                  "type": "indices",
+                  "title": "Indices",
+                  "value": "Stick"
+                },
+                {
+                  "type": "color",
+                  "title": "Color",
+                  "value": "Blue"
+                },
+                {
+                  "type": "withManual/booklet",
+                  "title": "With Manual/Booklet",
+                  "value": "Yes"
+                },
+                {
+                  "type": "features",
+                  "title": "Features",
+                  "value": "Water Resistant up to 100 m, Date"
+                },
+                {
+                  "type": "warranty",
+                  "title": "Warranty",
+                  "value": "5-year manufacturer warranty"
+                },
+                {
+                  "type": "sellerWarranty",
+                  "title": "Seller Warranty",
+                  "value": "Yes"
+                },
+                {
+                  "type": "manufacturerWarranty",
+                  "title": "Manufacturer Warranty",
+                  "value": "5 Years"
+                },
+                {
+                  "type": "countryOfOrigin",
+                  "title": "Country of Origin",
+                  "value": "Switzerland"
+                },
+                {
+                  "type": "customized",
+                  "title": "Customized",
+                  "value": "No"
+                },
+                {
+                  "type": "withOriginalBox/packaging",
+                  "title": "With Original Box/Packaging",
+                  "value": "Yes"
+                },
+                {
+                  "type": "band/strap",
+                  "title": "Band/Strap",
+                  "value": "Leather"
+                },
+                {
+                  "type": "upc",
+                  "title": "UPC",
+                  "value": "Does not apply"
+                },
+                {
+                  "type": "brand",
+                  "title": "Brand",
+                  "value": "Breitling"
+                },
+                {
+                  "type": "type",
+                  "title": "Type",
+                  "value": "Wristwatch"
+                },
+                {
+                  "type": "department",
+                  "title": "Department",
+                  "value": "Unisex Adults"
+                },
+                {
+                  "type": "waterResistance",
+                  "title": "Water Resistance",
+                  "value": "Not Water Resistant"
+                },
+                {
+                  "type": "movement",
+                  "title": "Movement",
+                  "value": "Mechanical (Automatic)"
+                },
+                {
+                  "type": "bandColor",
+                  "title": "Band Color",
+                  "value": "Blue"
+                },
+                {
+                  "type": "bandMaterial",
+                  "title": "Band Material",
+                  "value": "Leather"
+                },
+                {
+                  "type": "watchShape",
+                  "title": "Watch Shape",
+                  "value": "Round"
+                },
+                {
+                  "type": "model",
+                  "title": "Model",
+                  "value": "Breitling Top Time B31"
+                },
+                {
+                  "type": "caseSize",
+                  "title": "Case Size",
+                  "value": "38 mm"
+                },
+                {
+                  "type": "caseMaterial",
+                  "title": "Case Material",
+                  "value": "Stainless Steel"
+                },
+                {
+                  "type": "referenceNumber",
+                  "title": "Reference Number",
+                  "value": "AB3113A71C1X1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "product_details",
+          "title": "About this product",
+          "sections": [
+            {
+              "type": "productIdentifiers",
+              "title": "Product Identifiers",
+              "fields": [
+                {
+                  "type": "brand",
+                  "title": "Brand",
+                  "value": "Breitling"
+                },
+                {
+                  "type": "referenceNumber",
+                  "title": "Reference Number",
+                  "value": "AB3113A71C1X1"
+                },
+                {
+                  "type": "model",
+                  "title": "Model",
+                  "value": "Breitling Top Time B31"
+                },
+                {
+                  "type": "ebayProductId(epid)",
+                  "title": "eBay Product ID (ePID)",
+                  "value": "12085892325"
+                }
+              ]
+            },
+            {
+              "type": "productKeyFeatures",
+              "title": "Product Key Features",
+              "fields": [
+                {
+                  "type": "waterResistance",
+                  "title": "Water Resistance",
+                  "value": "Not Water Resistant"
+                },
+                {
+                  "type": "movement",
+                  "title": "Movement",
+                  "value": "Mechanical (Automatic)"
+                },
+                {
+                  "type": "type",
+                  "title": "Type",
+                  "value": "Wristwatch"
+                },
+                {
+                  "type": "department",
+                  "title": "Department",
+                  "value": "Unisex Adults"
+                },
+                {
+                  "type": "bandColor",
+                  "title": "Band Color",
+                  "value": "Blue"
+                },
+                {
+                  "type": "bandMaterial",
+                  "title": "Band Material",
+                  "value": "Leather"
+                },
+                {
+                  "type": "watchShape",
+                  "title": "Watch Shape",
+                  "value": "Round"
+                },
+                {
+                  "type": "caseSize",
+                  "title": "Case Size",
+                  "value": "38 mm"
+                },
+                {
+                  "type": "caseMaterial",
+                  "title": "Case Material",
+                  "value": "Stainless Steel"
+                }
+              ]
+            },
+            {
+              "type": "additionalProductFeatures",
+              "title": "Additional Product Features",
+              "fields": [
+                {
+                  "type": "manufacturerCaseMaterial",
+                  "title": "Manufacturer Case Material",
+                  "value": "Stainless steel"
+                },
+                {
+                  "type": "manufacturerBandColor",
+                  "title": "Manufacturer Band Color",
+                  "value": "Blue"
+                },
+                {
+                  "type": "manufacturerBandMaterial",
+                  "title": "Manufacturer Band Material",
+                  "value": "Calfskin leather"
+                },
+                {
+                  "type": "modelReferenceNumber",
+                  "title": "Model Reference Number",
+                  "value": "AB3113"
+                },
+                {
+                  "type": "subCollection",
+                  "title": "Sub Collection",
+                  "value": "Top Time B31"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "last_revision_datetime": {
+        "original": "Dec 14, 2026 14:32:58 PST",
+        "iso8601": "2026-12-14T14:32:58-08:00"
+      },
+      "revisions_link": "https://www.ebay.com/rvh/820336004169"
+    },
+    "condition": "New with box and papers",
+    "quantity": {
+      "availability_signal": "2 available",
+      "available_per_buyer": {
+        "min": 1,
+        "max": 2
+      },
+      "sold": 1
+    },
+    "shop_with_confidence": [
+      {
+        "type": "authenticity_guarantee",
+        "title": "Authenticity Guarantee",
+        "snippet_groups": [
+          [
+            {
+              "text": "Your purchase is carefully inspected for authenticity and condition, backed by eBay Money Back Guarantee"
+            }
+          ],
+          [
+            {
+              "text": "Learn more",
+              "link": "https://www.ebay.com/cdp/vas?iswebview=false&bp_Id=bp-11753595139&optionality=MANDATORY"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "swc_top_rated_plus",
+        "title": "Top Rated Plus",
+        "snippet_groups": [
+          [
+            {
+              "text": "Top rated seller, fast shipping, and free returns."
+            },
+            {
+              "text": "Learn more",
+              "link": "https://www.ebay.com/help/buying/resolving-issues-sellers/seller-ratings?id=4023#TopRatedPlus"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "seller_results": {
+    "type": "store",
+    "name": "WatchMaxx",
+    "username": "watchmaxx",
+    "bio": "Through commitment to our customers, WatchMaxx leads the way in providing luxury watches by offering competitive prices.We provide authentic, trustworthy and honest dealings coupled with exceptional service before, during and after the sale.We sell a large collection of luxury watches.If the style or color you desire is not shown on our website, we can locate and deliver.(All watches are shipped in the original box)WatchMaxx is an authorized Victorinox Swiss Army reseller, and all Victorinox Swiss Army watches come with a 5 year manufacturers warranty.",
+    "joined_at": "Joined Jan 2000",
+    "sold_count": 88000,
+    "rating": 24949,
+    "positive_feedback": 100.0,
+    "profile_link": "https://www.ebay.com/str/watchmaxx",
+    "logo_link": "https://i.ebayimg.com/images/g/Ww0AAOSwlX5c8USz/s-l140.jpg",
+    "popular_categories": {
+      "list": [
+        {
+          "title": "Baume & Mercier",
+          "link": "https://www.ebay.com/str/watchmaxx/Baume-Mercier/_i.html?store_cat=20780301012",
+          "category_id": "20780301012"
+        },
+        {
+          "title": "Bell & Ross",
+          "link": "https://www.ebay.com/str/watchmaxx/Bell-Ross/_i.html?store_cat=3576100012",
+          "category_id": "3576100012"
+        },
+        {
+          "title": "Blancpain",
+          "link": "https://www.ebay.com/str/watchmaxx/Blancpain/_i.html?store_cat=11363884012",
+          "category_id": "11363884012"
+        },
+        {
+          "title": "Breitling",
+          "link": "https://www.ebay.com/str/watchmaxx/Breitling/_i.html?store_cat=1574893",
+          "category_id": "1574893"
+        },
+        {
+          "title": "Bulgari",
+          "link": "https://www.ebay.com/str/watchmaxx/Bulgari/_i.html?store_cat=20780303012",
+          "category_id": "20780303012"
+        },
+        {
+          "title": "Cartier",
+          "link": "https://www.ebay.com/str/watchmaxx/Cartier/_i.html?store_cat=20781437012",
+          "category_id": "20781437012"
+        },
+        {
+          "title": "Chanel",
+          "link": "https://www.ebay.com/str/watchmaxx/Chanel/_i.html?store_cat=507770012",
+          "category_id": "507770012"
+        },
+        {
+          "title": "Chopard",
+          "link": "https://www.ebay.com/str/watchmaxx/Chopard/_i.html?store_cat=507771012",
+          "category_id": "507771012"
+        },
+        {
+          "title": "Costa Del Mar",
+          "link": "https://www.ebay.com/str/watchmaxx/Costa-Del-Mar/_i.html?store_cat=21800375012",
+          "category_id": "21800375012"
+        }
+      ],
+      "see_all_link": "https://www.ebay.com/sch/i.html?_dkr=1&iconV2Request=true&_blrs=recall_filtering&_ssn=watchmaxx&store_cat=0&store_name=watchmaxx&_oac=1"
+    },
+    "rating_scores": [
+      {
+        "title": "Accurate description",
+        "value": 5.0
+      },
+      {
+        "title": "Reasonable shipping cost",
+        "value": 5.0
+      },
+      {
+        "title": "Shipping speed",
+        "value": 5.0
+      },
+      {
+        "title": "Communication",
+        "value": 5.0
+      }
+    ],
+    "reviews": {
+      "groups": {
+        "this_product": {
+          "count": 1,
+          "list": [
+            {
+              "review_id": "2659716939022",
+              "sentiment": "positive",
+              "author": {
+                "username": "e***t",
+                "rating": 204
+              },
+              "text": "A+",
+              "created_time": "Past month",
+              "verified_purchase": true
+            }
+          ]
+        },
+        "all_products": {
+          "count": 25654,
+          "list": [
+            {
+              "review_id": "2606197496022",
+              "sentiment": "positive",
+              "author": {
+                "username": "i***l",
+                "rating": 787
+              },
+              "text": "Was kinda hesitant 1st time on seller. Liked what I saw and bought. Received a good quality watch brand new. Had it authenticated n it was good. Value was fair. The watch n boxes appeared good. Did not come with papers so communicated. The process was long n arduous but finally received my warranty book. Thank you! The CS care Jean was professional but right questions needed to be asked to get response. Appearance of watch was new. Hopefully there will be no issues going forward. 🙏👍🏻🙂",
+              "created_time": "Past 6 months",
+              "product": {
+                "id": "387231374203",
+                "link": "https://www.ebay.com/itm/387231374203",
+                "title": "New Tissot Le Locle Powermatic 80 20th Men's Watch T006.407.11.033.03 (#387231374203)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2591686221022",
+              "sentiment": "positive",
+              "author": {
+                "username": "r***2",
+                "rating": 9
+              },
+              "text": "Flawless experience with WatchMaxx. Brand-new Panerai Radiomir PAM01383 at an excellent price, shipped promptly and verified through eBay's Authenticity Guarantee. Arrived pristine in Panerai's current eco packaging — minimal paperwork is the norm now, which customer service confirmed quickly. Registered directly with Panerai; digital warranty card issued, factory coverage to 2034. Professional, seasoned seller. Would absolutely buy again.",
+              "created_time": "Past 6 months",
+              "product": {
+                "id": "820043623526",
+                "link": "https://www.ebay.com/itm/820043623526",
+                "title": "New Panerai Radiomir Officine 45mm Blue Dial Leather Strap Men's Watch PAM01383 (#820043623526)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2625743079022",
+              "sentiment": "positive",
+              "author": {
+                "username": "0***d",
+                "rating": 35
+              },
+              "text": "Super easy transaction beginning to end. Clear and responsive communication, nice value for the Calibre E4 42MM. Watch arrived very quickly via FedEx, just as described by the seller. Brand new OEM Tag Heuer factory sealed in the box with everything described included. Beautiful appearance and top quality. Very happy with this purchase. ⭐️⭐️⭐️⭐️⭐️",
+              "image_link": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/ytwAAeSwUipq-28f/$_1.JPG?set_id=8800005007",
+              "created_time": "Past month",
+              "product": {
+                "id": "406047399947",
+                "link": "https://www.ebay.com/itm/406047399947",
+                "title": "New Tag Heuer Connected Calibre E4 - 42mm Black Men's Watch SBR8010.BT6255 (#406047399947)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2487663912022",
+              "sentiment": "positive",
+              "author": {
+                "username": "9***l",
+                "rating": 90
+              },
+              "text": "Watch arrived brand new as described operating within factory spec, and came with an active factory warranty, which was an amazing value. WatchMaxx was very communicative and answered all my questions, the quality of their service was awesome. Will definitely do business with them again, you have a new repeat customer!",
+              "created_time": "Past 6 months",
+              "product": {
+                "title": "New Breitling Avenger B01 Chronograph 44 Night Men's Watch SB0147101B1X1 (#358573577294)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2460031481022",
+              "sentiment": "positive",
+              "author": {
+                "username": "t***t",
+                "rating": 44
+              },
+              "text": "Item came as described, in perfect condition (new). The seller went a step further and securely packaged the watch. In addition, the seller provided 2 day shipping at no cost. What a great value! Thank you for my new watch! I’ll be sure to check here for any future watch purchases.",
+              "created_time": "Past 6 months",
+              "product": {
+                "title": "New Hamilton Khaki Field King Auto Black Dial Leather Men's Watch H64455533 (#401995350572)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2631241910022",
+              "sentiment": "positive",
+              "author": {
+                "username": "d***b",
+                "rating": 104
+              },
+              "text": "Outstanding seller! The watch arrived in perfect condition, exactly as described, and exceeded my expectations. Super fast shipping and incredibly quick turnaround. Communication was excellent throughout the entire process, with prompt responses and outstanding customer service. A truly professional, trustworthy seller who clearly values their customers. I'm extremely happy with my purchase and will absolutely buy from this seller again. Highly recommended! A+",
+              "created_time": "Past month",
+              "product": {
+                "id": "407190912563",
+                "link": "https://www.ebay.com/itm/407190912563",
+                "title": "New Mido Commander 1959 Automatic 37mm Turquoise Women's Watch M8429.4.25.11 (#407190912563)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2550110289022",
+              "sentiment": "positive",
+              "author": {
+                "username": "r***.",
+                "rating": 6
+              },
+              "text": "We settle a satisfactory agreement in a watch purchase I couldn't receive because of a rescheduled trip outside USA, I contacted Watchmaxx the same day I've placed the order and they agreed to cancel it and fully refund the payment. I'm seriously considering to buy my next watch from them at my return. They resulted great and understanding dealers.",
+              "created_time": "Past 6 months",
+              "product": {
+                "id": "387023161797",
+                "link": "https://www.ebay.com/itm/387023161797",
+                "title": "New Hamilton Khaki Field King Auto Black Dial Stainless Men's Watch H64455133 (#387023161797)"
+              },
+              "verified_purchase": true
+            },
+            {
+              "review_id": "2605314700022",
+              "sentiment": "positive",
+              "author": {
+                "username": "d***n",
+                "rating": 454
+              },
+              "text": "I ordered wrong item and requested order canceled. Seller canceled order in timely matter so order never ship. Fully refunded. Seller very efficient and response. Would do business again if order correct item.",
+              "created_time": "Past 6 months",
+              "product": {
+                "id": "358634361361",
+                "link": "https://www.ebay.com/itm/358634361361",
+                "title": "New Movado Museum 39mm Black Dial Stainless Steel Men's Watch 0606367 (#358634361361)"
+              },
+              "verified_purchase": true
+            }
+          ]
+        }
+      },
+      "see_all_link": "https://www.ebay.com/fdbk/mweb_profile?fdbkType=FeedbackReceivedAsSeller&item_id=820336004169&username=watchmaxx&filter=feedback_page%3ARECEIVED_AS_SELLER&sort=RELEVANCEV2#tab1"
+    },
+    "serpapi_link": "https://serpapi.com/search.json?ebay_domain=ebay.com&engine=ebay_seller&seller_id=watchmaxx&type=store"
+  },
+  "related_products": [
+    {
+      "product_id": "840101298584",
+      "product_link": "https://www.ebay.com/itm/840101298584",
+      "title": "Breitling Navitimer B01 Chronograph 46mm AB0127 Blue Dial Box & Books & Papers",
+      "price": {
+        "amount": 5287.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/sIYAAeSwQvpq7ipL/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "Free delivery",
+        "Popular"
+      ]
+    },
+    {
+      "product_id": "820347984884",
+      "product_link": "https://www.ebay.com/itm/820347984884",
+      "title": "New Breitling Top Time B31 White Dial Leather Strap Men's Watch AB3113281A1X1",
+      "price": {
+        "amount": 4643.6,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/lWQAAeSw7wVrIG62/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$5,850.00",
+        "21% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "21% off",
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$5,850.00"
+      ]
+    },
+    {
+      "product_id": "358777291593",
+      "product_link": "https://www.ebay.com/itm/358777291593",
+      "title": "New Breitling Top Time B31 Automatic 38mm White Dial Men's Watch AB3113281A1A1",
+      "price": {
+        "amount": 4512.5,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/oE4AAeSwrRRrIGxC/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$6,150.00",
+        "27% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "27% off",
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$6,150.00"
+      ],
+      "signals": [
+        "LAST ONE"
+      ]
+    },
+    {
+      "product_id": "327172985933",
+      "product_link": "https://www.ebay.com/itm/327172985933",
+      "title": "Breitling Navitimer D23322 Chronograph Date 18K Gold Steel 42MM Men's Automatic",
+      "price": {
+        "amount": 6500.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/SxEAAeSwXf5qEL01/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "+ $7.93 delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "Popular"
+      ]
+    },
+    {
+      "product_id": "178257882890",
+      "product_link": "https://www.ebay.com/itm/178257882890",
+      "title": "Breitling Navitimer Automatic Chronograph Silver Dial Brown Leather Strap",
+      "price": {
+        "amount": 3500.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/QhkAAeSwZKtqPrsE/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "+ $7.93 delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "Popular"
+      ]
+    },
+    {
+      "product_id": "406760356153",
+      "product_link": "https://www.ebay.com/itm/406760356153",
+      "title": "New Breitling Top Time B31 Automatic Blue Dial Men's Watch AB3113A71C1A1",
+      "price": {
+        "amount": 4059.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/oVYAAeSw0z5rH7JF/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$6,150.00",
+        "34% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "34% off",
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$6,150.00"
+      ]
+    },
+    {
+      "product_id": "840086636452",
+      "product_link": "https://www.ebay.com/itm/840086636452",
+      "title": "(NO TARIFF/TAX) Cartier Ballon Bleu 42mm Ref. 3001 – Two-Tone 18K/ES Full Set",
+      "price": {
+        "amount": 5999.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/OFAAAeSwf8dq6TMz/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "Free delivery",
+        "21 watchers"
+      ],
+      "bold_extensions": [
+        "Free delivery",
+        "21 watchers"
+      ]
+    },
+    {
+      "product_id": "900046821110",
+      "product_link": "https://www.ebay.com/itm/900046821110",
+      "title": "Breitling Aviator 8 B01 Chronograph Blue Dial 43mm AB0119131C1P1 Box & Papers",
+      "price": {
+        "amount": 3999.99,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/SngAAeSwmjNq4cgp/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "Free delivery",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ]
+    },
+    {
+      "product_id": "389403368941",
+      "product_link": "https://www.ebay.com/itm/389403368941",
+      "title": "New Breitling Navitimer Automatic 41 GMT Blue Dial Men's Watch A32310171C1P1",
+      "price": {
+        "amount": 4617.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/UCwAAeSwdd1rCKJ0/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$6,450.00",
+        "28% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "28% off",
+        "Free delivery",
+        "Popular"
+      ],
+      "strikethrough_extensions": [
+        "$6,450.00"
+      ],
+      "signals": [
+        "ALMOST GONE"
+      ]
+    },
+    {
+      "product_id": "383252275123",
+      "product_link": "https://www.ebay.com/itm/383252275123",
+      "title": "New Longines Master Collection Moonphase Chronograph Men's Watch L2.673.4.78.3",
+      "price": {
+        "amount": 3232.85,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/z08AAeSwNpxrIGCP/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$4,100.00",
+        "21% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "75 sold"
+      ],
+      "bold_extensions": [
+        "21% off",
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$4,100.00"
+      ],
+      "signals": [
+        "LAST ONE"
+      ]
+    },
+    {
+      "product_id": "358530558593",
+      "product_link": "https://www.ebay.com/itm/358530558593",
+      "title": "New Breitling Avenger B01 Chronograph 42 Night Men's Watch SB0146101L1X1",
+      "price": {
+        "amount": 4987.5,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/8HMAAeSwaitrIGtO/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$9,550.00",
+        "48% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "48% off",
+        "Free delivery",
+        "Popular"
+      ],
+      "strikethrough_extensions": [
+        "$9,550.00"
+      ]
+    },
+    {
+      "product_id": "405161917203",
+      "product_link": "https://www.ebay.com/itm/405161917203",
+      "title": "New Breitling Navitimer Automatic 41 GMT Beige Dial Men's Watch A32310211G1P1",
+      "price": {
+        "amount": 5253.5,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/C2UAAeSwKQ1rIGXr/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$6,450.00",
+        "19% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "19% off",
+        "Free delivery",
+        "Popular"
+      ],
+      "strikethrough_extensions": [
+        "$6,450.00"
+      ],
+      "signals": [
+        "ALMOST GONE"
+      ]
+    },
+    {
+      "product_id": "406760356153",
+      "product_link": "https://www.ebay.com/itm/406760356153",
+      "title": "New Breitling Top Time B31 Automatic Blue Dial Men's Watch AB3113A71C1A1",
+      "price": {
+        "amount": 4059.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/oVYAAeSw0z5rH7JF/s-l96.jpg",
+      "extensions": [
+        "$6,150.00",
+        "Free delivery"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$6,150.00"
+      ]
+    },
+    {
+      "product_id": "880087895257",
+      "product_link": "https://www.ebay.com/itm/880087895257",
+      "title": "2026 Breitling Top Time B31 38mm Stainless Steel AB3113A71C1X1",
+      "price": {
+        "amount": 3795.25,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/m2AAAeSwsO1rD9Hg/s-l96.jpg",
+      "extensions": [
+        "$3,995.00",
+        "Free delivery"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$3,995.00"
+      ]
+    },
+    {
+      "product_id": "880038928181",
+      "product_link": "https://www.ebay.com/itm/880038928181",
+      "title": "2026 Breitling Top Time B31 38mm Stainless Steel AB3113171L1A1",
+      "price": {
+        "amount": 3795.25,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/pQAAAeSwUD9rDoNm/s-l96.jpg",
+      "extensions": [
+        "$3,995.00",
+        "Free delivery"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$3,995.00"
+      ]
+    },
+    {
+      "product_id": "156967027710",
+      "product_link": "https://www.ebay.com/itm/156967027710",
+      "title": "PAPERS Carl F. Bucherer Manero Flyback 43mm BLUE Stainless 00.10919.08.53.21 BOX",
+      "price": {
+        "amount": 3563.3,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/7ioAAeSw7Z9pOJB1/s-l96.jpg",
+      "extensions": [
+        "+ $195.00 delivery"
+      ]
+    },
+    {
+      "product_id": "206753870606",
+      "product_link": "https://www.ebay.com/itm/206753870606",
+      "title": "Breitling Superocean Super Diver E10379 Blue Camo Titanium 46MM Men's Automatic",
+      "price": {
+        "amount": 3700.25,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/mVEAAeSwdh5qf00c/s-l96.jpg",
+      "extensions": [
+        "$3,895.00",
+        "+ $40.00 delivery"
+      ],
+      "strikethrough_extensions": [
+        "$3,895.00"
+      ]
+    },
+    {
+      "product_id": "324193053273",
+      "product_link": "https://www.ebay.com/itm/324193053273",
+      "title": "100% AUTHENTIC BREITLING WINGS 18mm LINK Ref: A10350 A10050 B10350 340A",
+      "price": {
+        "amount": 95.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/XDEAAOSwseZb4QE9/s-l500.jpg",
+      "condition": "New (Other)",
+      "extensions": [
+        "Free delivery",
+        "Top Rated Plus",
+        "38 sold"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "detected_extensions": {
+        "top_rated_plus": true
+      },
+      "signals": [
+        "ALMOST GONE"
+      ]
+    },
+    {
+      "product_id": "237234350466",
+      "product_link": "https://www.ebay.com/itm/237234350466",
+      "title": "Breitling AB3113 Auto Chronograph Men's Blue Dial Silver SS Blue Leather Strap",
+      "price": {
+        "amount": 3995.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/aXMAAeSwPmlrF3Xi/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "2h 33m",
+        "+ $75.00 delivery",
+        "Authenticity Guarantee",
+        "Seller with 100% positive feedback"
+      ]
+    },
+    {
+      "product_id": "324825467421",
+      "product_link": "https://www.ebay.com/itm/324825467421",
+      "title": "100% AUTHENTIC BREITLING B1 B2 STEEL LINK 18mm A78362 A68362 A42362 874A",
+      "price": {
+        "amount": 95.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/jFwAAeSwqvJo3YSs/s-l500.jpg",
+      "condition": "New (Other)",
+      "extensions": [
+        "Free delivery",
+        "Top Rated Plus",
+        "35 sold"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "detected_extensions": {
+        "top_rated_plus": true
+      },
+      "signals": [
+        "ALMOST GONE"
+      ]
+    },
+    {
+      "product_id": "900046821110",
+      "product_link": "https://www.ebay.com/itm/900046821110",
+      "title": "Breitling Aviator 8 B01 Chronograph Blue Dial 43mm AB0119131C1P1 Box & Papers",
+      "price": {
+        "amount": 3999.99,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/SngAAeSwmjNq4cgp/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "Free delivery",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ]
+    },
+    {
+      "product_id": "324825464393",
+      "product_link": "https://www.ebay.com/itm/324825464393",
+      "title": "AUTHENTIC 18MM LINK FOR BREITLING CHRONOMAT/CROSSWIND 301A A13355 A13055 A13050",
+      "price": {
+        "amount": 95.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/XDEAAOSwseZb4QE9/s-l500.jpg",
+      "condition": "New (Other)",
+      "extensions": [
+        "Free delivery",
+        "Top Rated Plus",
+        "48 sold"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "detected_extensions": {
+        "top_rated_plus": true
+      },
+      "signals": [
+        "ALMOST GONE"
+      ]
+    },
+    {
+      "product_id": "178257882890",
+      "product_link": "https://www.ebay.com/itm/178257882890",
+      "title": "Breitling Navitimer Automatic Chronograph Silver Dial Brown Leather Strap",
+      "price": {
+        "amount": 3500.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/QhkAAeSwZKtqPrsE/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "+ $7.93 delivery",
+        "Authenticity Guarantee",
+        "Popular"
+      ],
+      "bold_extensions": [
+        "Popular"
+      ]
+    },
+    {
+      "product_id": "278183232780",
+      "product_link": "https://www.ebay.com/itm/278183232780",
+      "title": "Rolex Oyster Perpetual Date Silver Dial Non-Numeric Hour Marks Metal 15000",
+      "price": {
+        "amount": 2655.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/wV4AAeSw03hqVuka/s-l500.jpg",
+      "condition": "Pre-owned",
+      "extensions": [
+        "Free delivery",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ]
+    },
+    {
+      "product_id": "126651130769",
+      "product_link": "https://www.ebay.com/itm/126651130769",
+      "title": "Breitling Mens Avenger Chronograph Blue Dial Automatic New Watch Tang Buckle",
+      "price": {
+        "amount": 5150.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/spwAAOSw709mu4b6/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 99% positive feedback"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ]
+    },
+    {
+      "product_id": "820347984884",
+      "product_link": "https://www.ebay.com/itm/820347984884",
+      "title": "New Breitling Top Time B31 White Dial Leather Strap Men's Watch AB3113281A1X1",
+      "price": {
+        "amount": 4643.6,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/lWQAAeSw7wVrIG62/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "$5,850.00",
+        "21% off",
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 100% positive feedback"
+      ],
+      "bold_extensions": [
+        "21% off",
+        "Free delivery"
+      ],
+      "strikethrough_extensions": [
+        "$5,850.00"
+      ]
+    },
+    {
+      "product_id": "127402821343",
+      "product_link": "https://www.ebay.com/itm/127402821343",
+      "title": "Breitling Top Time 41mm RB0176 Brown Dial Black Leather Strap Gold Men's Watch",
+      "price": {
+        "amount": 18500.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/sRYAAeSw5pZoseiv/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 99% positive feedback"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ]
+    },
+    {
+      "product_id": "324193054868",
+      "product_link": "https://www.ebay.com/itm/324193054868",
+      "title": "100% AUTHENTIC BREITLING 18mm STEEL PILOT LINK FOR CHRONOMAT 303A 350A 351A 356A",
+      "price": {
+        "amount": 95.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/XDEAAOSwseZb4QE9/s-l500.jpg",
+      "condition": "New (Other)",
+      "extensions": [
+        "Free delivery",
+        "Top Rated Plus",
+        "47 sold"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ],
+      "detected_extensions": {
+        "top_rated_plus": true
+      },
+      "signals": [
+        "ALMOST GONE"
+      ]
+    },
+    {
+      "product_id": "127962441475",
+      "product_link": "https://www.ebay.com/itm/127962441475",
+      "title": "Breitling Aviator Super AVI B04 Black Dial Brown Leather Band Men's Watch AB0445",
+      "price": {
+        "amount": 8495.0,
+        "currency": "USD"
+      },
+      "image_link": "https://i.ebayimg.com/thumbs/images/g/obEAAeSw1w5qQ-8j/s-l500.jpg",
+      "condition": "New",
+      "extensions": [
+        "Free delivery",
+        "Authenticity Guarantee",
+        "Seller with 99% positive feedback"
+      ],
+      "bold_extensions": [
+        "Free delivery"
+      ]
+    }
+  ]
+}
